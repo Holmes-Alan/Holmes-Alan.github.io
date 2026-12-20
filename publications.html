@@ -4,485 +4,899 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="robots" content="index,follow">
-  <meta name="description" content="Publications — Zhi-Song Liu, LUT University">
+  <meta name="description" content="Publications — Zhi-Song Liu, Associate Professor at LUT University, Finland.">
   <title>Publications — Zhi-Song Liu</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <link rel="stylesheet" href="style.css">
+  <script src="main.js" defer></script>
 </head>
 <body>
 
-<nav>
+<div class="top-accent" aria-hidden="true"></div>
+
+<nav class="site-nav" aria-label="Primary">
   <div class="nav-inner">
-    <a class="nav-brand" href="index.html">Zhi-Song Liu</a>
-    <a href="index.html">Home</a>
-    <a href="publications.html" class="active">Publications</a>
-    <a href="softwares.html">Software</a>
-    <a href="services.html">Services</a>
-    <a href="news.html">News</a>
+    <a class="nav-brand" href="index.html">
+      Zhi-Song Liu
+      <span class="nav-brand-sub">LUT University</span>
+    </a>
+    <button type="button" class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>
+    </button>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="publications.html" class="active">Publications</a>
+      <a href="softwares.html">Software</a>
+      <a href="services.html">Services</a>
+      <a href="news.html">News</a>
+    </div>
   </div>
 </nav>
 
 <main>
+
+  <header class="page-header">
+    <div class="page-header-top">
+      <div>
+        <span class="eyebrow">Peer-Reviewed &amp; Preprints · 2015–2026</span>
+        <h1 class="page-title">Publications</h1>
+      </div>
+      <div class="social-links" style="margin-top:0;">
+        <a class="social-btn" href="https://scholar.google.com/citations?user=3vm7iAwAAAAJ&hl" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 24a7 7 0 1 1 0-14 7 7 0 0 1 0 14zm0-24L0 9.5l4.838 3.94A8 8 0 0 1 12 9a8 8 0 0 1 7.162 4.44L24 9.5z"/></svg>
+          Google Scholar
+        </a>
+        <a class="social-btn" href="https://orcid.org/0000-0003-4507-3097" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.372 0 0 5.372 0 12s5.372 12 12 12 12-5.372 12-12S18.628 0 12 0zM7.369 4.378c.525 0 .947.431.947.947s-.422.947-.947.947a.95.95 0 0 1-.947-.947c0-.525.422-.947.947-.947zm-.722 3.038h1.444v10.041H6.647V7.416zm3.562 0h3.9c3.712 0 5.344 2.653 5.344 5.025 0 2.578-2.016 5.025-5.325 5.025h-3.919V7.416zm1.444 1.303v7.444h2.297c3.272 0 4.022-2.484 4.022-3.722 0-2.016-1.284-3.722-4.097-3.722h-2.222z"/></svg>
+          ORCID
+        </a>
+      </div>
+    </div>
+    <p class="page-lead">
+      Selected journal articles, conference papers, and preprints spanning atmospheric &amp; climate AI, flow matching &amp; neural operators, and computer vision. Click any key figure to inspect it full-size.
+    </p>
+  </header>
+
+  <!-- ── INTERACTIVE FILTER BAR ── -->
+  <div class="pub-toolbar" role="region" aria-label="Filter publications">
+    <div class="pub-search-row">
+      <div class="search-wrap">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+        <input id="pub-search" class="pub-search" type="search" placeholder="Search by title, author, venue, or year (e.g. TopoFlow, AAAI, Rupp)…" aria-label="Search publications">
+      </div>
+      <div class="pub-count-bar">
+        <span id="pub-count">Showing all publications</span>
+        <button id="pub-reset" type="button" class="pub-reset-btn">Clear filters</button>
+      </div>
+    </div>
+
+    <div class="filter-rows">
+      <div class="filter-group" role="group" aria-label="Filter by research topic">
+        <span class="filter-label">Topic</span>
+        <button type="button" class="filter-pill active" data-filter-topic="all">All Topics</button>
+        <button type="button" class="filter-pill" data-filter-topic="atmospheric">Atmospheric &amp; Climate AI</button>
+        <button type="button" class="filter-pill" data-filter-topic="operators">Flow Matching &amp; Neural Operators</button>
+        <button type="button" class="filter-pill" data-filter-topic="vision">Computer Vision &amp; Restoration</button>
+      </div>
+      <div class="filter-group" role="group" aria-label="Filter by publication type">
+        <span class="filter-label">Type</span>
+        <button type="button" class="filter-pill active" data-filter-type="all">All Types</button>
+        <button type="button" class="filter-pill" data-filter-type="journal">Journal</button>
+        <button type="button" class="filter-pill" data-filter-type="conference">Conference</button>
+        <button type="button" class="filter-pill" data-filter-type="preprint">Preprint</button>
+      </div>
+    </div>
+  </div>
+
   <section>
     <div class="card">
-      <h2 class="section-title">
-        Publications
-        <a href="https://scholar.google.com/citations?user=3vm7iAwAAAAJ&hl" target="_blank" rel="noopener">Google Scholar →</a>
-      </h2>
 
-      <!-- 2026 -->
+      <!-- ════════════════ 2026 ════════════════ -->
       <div class="pub-year-group">
-        <div class="pub-year">2026 <span style="font-size:0.72rem;color:var(--text-light);font-style:italic;letter-spacing:0;">(preprints)</span></div>
-
-        <div class="pub-entry">
-          <img src="https://ammarkheder.github.io/cran_pm/assets/figures/fig1_teaser.png" class="pub-thumb" alt="CRAN-PM" style="object-fit:cover;">
-          <div class="pub-info">
-            <div class="pub-title"><a href="https://arxiv.org/abs/2603.11725" target="_blank" rel="noopener">Cross-Resolution Attention Network for High-Resolution PM₂.₅ Prediction</a></div>
-            <div class="pub-authors">Ammar Kheder, Helmi Toropainen, Wenqing Peng, Samuel Antão, <strong>Zhi-Song Liu</strong> and Michael Boy.</div>
-            <div class="pub-venue">arXiv:2603.11725 · Under review (Computer Vision Conference, 2026)</div>
-            <div class="pub-links">
-              <a class="pub-link" href="https://arxiv.org/abs/2603.11725" target="_blank">arXiv</a>
-              <a class="pub-link" href="https://github.com/AmmarKheder/cran_pm" target="_blank">Code</a>
-              <a class="pub-link" href="https://ammarkheder.github.io/cran_pm/" target="_blank">Project</a>
-            </div>
-          </div>
+        <div class="pub-year">
+          <span>2026</span>
+          <span class="pub-year-count">9 papers</span>
         </div>
 
-        <div class="pub-entry">
-          <div class="pub-thumb-placeholder">No preview</div>
+        <article class="pub-entry" data-topics="atmospheric operators" data-type="preprint">
+          <button type="button" class="pub-thumb-btn" data-caption="FNO-MoE — An Actively Trained Neural Operator for Near-Explicit Atmospheric Chemistry (arXiv 2026)">
+            <img src="./homepage_files/fig_fnomoe_2026.png" class="pub-thumb contain" alt="FNO-MoE neural operator and active sampling overview" loading="lazy">
+            <span class="pub-thumb-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3M11 8v6M8 11h6"/></svg></span>
+          </button>
           <div class="pub-info">
-            <div class="pub-title"><a href="https://arxiv.org/abs/2603.11854" target="_blank" rel="noopener">Inverse Neural Operator for ODE Parameter Optimization</a></div>
-            <div class="pub-authors"><strong>Zhi-Song Liu</strong>, Wenqing Peng, Helmi Toropainen, Ammar Kheder, Andreas Rupp, Holger Froning, Xiaojie Lin and Michael Boy.</div>
-            <div class="pub-venue">arXiv:2603.11854 · Preprint (2026)</div>
+            <div class="pub-meta-top">
+              <span class="badge warm">Preprint · Oct 2026</span>
+              <span class="badge teal">Atmospheric AI</span>
+            </div>
+            <h3 class="pub-title"><a href="https://arxiv.org/abs/2610.33771" target="_blank" rel="noopener noreferrer">An Actively Trained Neural Operator for Near-Explicit Atmospheric Chemistry (FNO-MoE)</a></h3>
+            <div class="pub-authors"><strong>Zhi-Song Liu</strong>, Wenqing Peng, Ammar Kheder, Risto Makkonen and Michael Boy.</div>
+            <div class="pub-venue">arXiv:2610.33771 · Preprint, 2026</div>
             <div class="pub-links">
-              <a class="pub-link" href="https://arxiv.org/abs/2603.11854" target="_blank">arXiv</a>
+              <a class="pub-link" href="https://arxiv.org/abs/2610.33771" target="_blank" rel="noopener noreferrer">arXiv</a>
             </div>
           </div>
-        </div>
+        </article>
 
-        <div class="pub-entry">
-          <div class="pub-thumb-placeholder">No preview</div>
+        <article class="pub-entry" data-topics="atmospheric operators" data-type="preprint">
+          <button type="button" class="pub-thumb-btn" data-caption="CD-FFM — Climate Downscaling with Likelihood Functional Flow Matching (arXiv 2026)">
+            <img src="./homepage_files/fig_cdffm_2026.png" class="pub-thumb contain" alt="CD-FFM functional flow matching schematic for climate downscaling" loading="lazy">
+            <span class="pub-thumb-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3M11 8v6M8 11h6"/></svg></span>
+          </button>
           <div class="pub-info">
-            <div class="pub-title"><a href="https://arxiv.org/abs/2603.10987" target="_blank" rel="noopener">MCMC Informed Neural Emulators for Uncertainty Quantification in Dynamical Systems</a></div>
-            <div class="pub-authors"><strong>Zhi-Song Liu</strong> et al.</div>
-            <div class="pub-venue">arXiv:2603.10987 · Preprint (2026)</div>
+            <div class="pub-meta-top">
+              <span class="badge warm">Preprint · Oct 2026</span>
+              <span class="badge teal">Climate Downscaling</span>
+            </div>
+            <h3 class="pub-title"><a href="https://arxiv.org/abs/2610.33482" target="_blank" rel="noopener noreferrer">Climate Downscaling with Likelihood Functional Flow Matching (CD-FFM)</a></h3>
+            <div class="pub-authors"><strong>Zhi-Song Liu</strong>, Helmi Toropainen, Ammar Kheder and Michael Boy.</div>
+            <div class="pub-venue">arXiv:2610.33482 · Preprint, 2026</div>
             <div class="pub-links">
-              <a class="pub-link" href="https://arxiv.org/abs/2603.10987" target="_blank">arXiv</a>
+              <a class="pub-link" href="https://arxiv.org/abs/2610.33482" target="_blank" rel="noopener noreferrer">arXiv</a>
             </div>
           </div>
-        </div>
+        </article>
 
-        <div class="pub-entry">
-          <img src="https://ammarkheder.github.io/TopoFlow/assets/figures/china_pm25_publication.png" class="pub-thumb" alt="TopoFlow" style="object-fit:cover;">
+        <article class="pub-entry" data-topics="atmospheric operators" data-type="journal">
+          <button type="button" class="pub-thumb-btn" data-caption="Downscaling Neural Network for Coastal Simulations — Environmental Modelling &amp; Software (2026)">
+            <img src="./homepage_files/fig_coastal_2026.png" class="pub-thumb contain" alt="DNNCS coastal simulation downscaling workflow" loading="lazy">
+            <span class="pub-thumb-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3M11 8v6M8 11h6"/></svg></span>
+          </button>
           <div class="pub-info">
-            <div class="pub-title"><a href="https://arxiv.org/abs/2602.16821" target="_blank" rel="noopener">TopoFlow: Physics-guided Neural Networks for High-Resolution Air Quality Prediction</a></div>
+            <div class="pub-meta-top">
+              <span class="badge">Journal · Env. Model. Softw.</span>
+            </div>
+            <h3 class="pub-title"><a href="https://doi.org/10.1016/j.envsoft.2026.107147" target="_blank" rel="noopener noreferrer">Downscaling Neural Network for Coastal Simulations</a></h3>
+            <div class="pub-authors"><strong>Zhi-Song Liu</strong>, Markus Büttner, Matthew Scarborough, Eirik Valseth, Vadym Aizinger, Bernhard Kainz and Andreas Rupp.</div>
+            <div class="pub-venue">Environmental Modelling &amp; Software, Vol. 205, 107147, 2026</div>
+            <div class="pub-links">
+              <a class="pub-link" href="https://doi.org/10.1016/j.envsoft.2026.107147" target="_blank" rel="noopener noreferrer">DOI</a>
+              <a class="pub-link" href="https://arxiv.org/abs/2408.16553" target="_blank" rel="noopener noreferrer">arXiv</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="pub-entry" data-topics="operators vision" data-type="journal">
+          <button type="button" class="pub-thumb-btn" data-caption="Multiscale Corrections by Continuous Super-Resolution — Neural Networks (2026)">
+            <img src="./homepage_files/fig_multiscale_2026.jpg" class="pub-thumb contain" alt="Multiscale continuous super-resolution comparison" loading="lazy">
+            <span class="pub-thumb-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3M11 8v6M8 11h6"/></svg></span>
+          </button>
+          <div class="pub-info">
+            <div class="pub-meta-top">
+              <span class="badge">Journal · Neural Networks</span>
+            </div>
+            <h3 class="pub-title"><a href="https://doi.org/10.1016/j.neunet.2025.108516" target="_blank" rel="noopener noreferrer">Multiscale Corrections by Continuous Super-Resolution</a></h3>
+            <div class="pub-authors"><strong>Zhi-Song Liu</strong>, Roland Maier and Andreas Rupp.</div>
+            <div class="pub-venue">Neural Networks, Vol. 197, 108516, 2026</div>
+            <div class="pub-links">
+              <a class="pub-link" href="https://doi.org/10.1016/j.neunet.2025.108516" target="_blank" rel="noopener noreferrer">DOI</a>
+              <a class="pub-link" href="https://arxiv.org/abs/2411.07576" target="_blank" rel="noopener noreferrer">arXiv</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="pub-entry" data-topics="atmospheric" data-type="journal">
+          <button type="button" class="pub-thumb-btn" data-caption="TopoFlow — npj Climate and Atmospheric Science (2026)">
+            <img src="./homepage_files/fig_topoflow_2026.png" class="pub-thumb contain" alt="TopoFlow high-resolution China PM2.5 forecasting map" loading="lazy">
+            <span class="pub-thumb-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3M11 8v6M8 11h6"/></svg></span>
+          </button>
+          <div class="pub-info">
+            <div class="pub-meta-top">
+              <span class="badge">Journal · Nature Portfolio</span>
+              <span class="badge teal">Atmospheric AI</span>
+            </div>
+            <h3 class="pub-title"><a href="https://www.nature.com/articles/s41612-026-01417-5" target="_blank" rel="noopener noreferrer">TopoFlow: Physics-guided Neural Networks for High-Resolution Air Quality Prediction</a></h3>
             <div class="pub-authors">Ammar Kheder, Helmi Toropainen, Wenqing Peng, Samuel Antão, Jia Chen, Michael Boy and <strong>Zhi-Song Liu</strong>.</div>
             <div class="pub-venue">npj Climate and Atmospheric Science, 2026</div>
             <div class="pub-links">
-              <a class="pub-link" href="https://www.nature.com/articles/s41612-026-01417-5" target="_blank">DOI</a>
-              <a class="pub-link" href="https://github.com/AmmarKheder/TopoFlow" target="_blank">Code</a>
-              <a class="pub-link" href="https://ammarkheder.github.io/TopoFlow/" target="_blank">Project</a>
+              <a class="pub-link" href="https://www.nature.com/articles/s41612-026-01417-5" target="_blank" rel="noopener noreferrer">DOI</a>
+              <a class="pub-link" href="https://arxiv.org/abs/2602.16821" target="_blank" rel="noopener noreferrer">arXiv</a>
+              <a class="pub-link" href="https://github.com/AmmarKheder/TopoFlow" target="_blank" rel="noopener noreferrer">Code</a>
+              <a class="pub-link" href="https://ammarkheder.github.io/TopoFlow/" target="_blank" rel="noopener noreferrer">Project</a>
             </div>
           </div>
-        </div>
+        </article>
+
+        <article class="pub-entry" data-topics="operators vision" data-type="conference">
+          <button type="button" class="pub-thumb-btn" data-caption="PUFM — AAAI 2026">
+            <img src="./homepage_files/PUFM.jpg" class="pub-thumb contain" alt="PUFM point cloud upsampling via flow matching" loading="lazy">
+            <span class="pub-thumb-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3M11 8v6M8 11h6"/></svg></span>
+          </button>
+          <div class="pub-info">
+            <div class="pub-meta-top">
+              <span class="badge navy">Conference · AAAI 2026</span>
+            </div>
+            <h3 class="pub-title"><a href="https://doi.org/10.1609/aaai.v40i9.37685" target="_blank" rel="noopener noreferrer">PUFM: Efficient Point Cloud Upsampling via Flow Matching</a></h3>
+            <div class="pub-authors"><strong>Zhi-Song Liu</strong>, Chenhang He, Yakun Ju and Lei Li.</div>
+            <div class="pub-venue">Proceedings of the AAAI Conference on Artificial Intelligence (AAAI), Vol. 40, No. 9, pp. 7458–7466, 2026</div>
+            <div class="pub-links">
+              <a class="pub-link" href="https://doi.org/10.1609/aaai.v40i9.37685" target="_blank" rel="noopener noreferrer">DOI</a>
+              <a class="pub-link" href="https://arxiv.org/abs/2501.15286" target="_blank" rel="noopener noreferrer">arXiv</a>
+              <a class="pub-link" href="https://github.com/Holmes-Alan/PUFM" target="_blank" rel="noopener noreferrer">Code</a>
+              <a class="pub-link" href="https://colab.research.google.com/github/Holmes-Alan/PUFM/blob/main/PUFM_test.ipynb" target="_blank" rel="noopener noreferrer">Demo</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="pub-entry" data-topics="atmospheric" data-type="preprint">
+          <button type="button" class="pub-thumb-btn" data-caption="CRAN-PM — Cross-Resolution Attention Network for High-Resolution PM2.5 Prediction (arXiv 2026)">
+            <img src="./homepage_files/fig_cranpm_2026.png" class="pub-thumb" alt="CRAN-PM European 1 km PM2.5 prediction map" loading="lazy">
+            <span class="pub-thumb-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3M11 8v6M8 11h6"/></svg></span>
+          </button>
+          <div class="pub-info">
+            <div class="pub-meta-top">
+              <span class="badge warm">Preprint · Mar 2026</span>
+              <span class="badge teal">Atmospheric AI</span>
+            </div>
+            <h3 class="pub-title"><a href="https://arxiv.org/abs/2603.11725" target="_blank" rel="noopener noreferrer">CRAN-PM: Cross-Resolution Attention Network for High-Resolution PM₂.₅ Prediction</a></h3>
+            <div class="pub-authors">Ammar Kheder, Helmi Toropainen, Wenqing Peng, Samuel Antão, <strong>Zhi-Song Liu</strong> and Michael Boy.</div>
+            <div class="pub-venue">arXiv:2603.11725 · Preprint, 2026</div>
+            <div class="pub-links">
+              <a class="pub-link" href="https://arxiv.org/abs/2603.11725" target="_blank" rel="noopener noreferrer">arXiv</a>
+              <a class="pub-link" href="https://github.com/AmmarKheder/cran_pm" target="_blank" rel="noopener noreferrer">Code</a>
+              <a class="pub-link" href="https://ammarkheder.github.io/cran_pm/" target="_blank" rel="noopener noreferrer">Project</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="pub-entry" data-topics="operators atmospheric" data-type="preprint">
+          <button type="button" class="pub-thumb-btn" data-caption="Inverse Neural Operator for ODE Parameter Optimization (arXiv 2026)">
+            <img src="./homepage_files/fig_inverse_ode_2026.jpg" class="pub-thumb contain" alt="Inverse neural operator ODE trajectory and parameter evolution" loading="lazy">
+            <span class="pub-thumb-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3M11 8v6M8 11h6"/></svg></span>
+          </button>
+          <div class="pub-info">
+            <div class="pub-meta-top">
+              <span class="badge warm">Preprint · Mar 2026</span>
+            </div>
+            <h3 class="pub-title"><a href="https://arxiv.org/abs/2603.11854" target="_blank" rel="noopener noreferrer">Inverse Neural Operator for ODE Parameter Optimization</a></h3>
+            <div class="pub-authors"><strong>Zhi-Song Liu</strong>, Wenqing Peng, Helmi Toropainen, Ammar Kheder, Andreas Rupp, Holger Fröning, Xiaojie Lin and Michael Boy.</div>
+            <div class="pub-venue">arXiv:2603.11854 · Preprint, 2026</div>
+            <div class="pub-links">
+              <a class="pub-link" href="https://arxiv.org/abs/2603.11854" target="_blank" rel="noopener noreferrer">arXiv</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="pub-entry" data-topics="operators" data-type="preprint">
+          <button type="button" class="pub-thumb-btn" data-caption="MCMC Informed Neural Emulators for Uncertainty Quantification in Dynamical Systems (arXiv 2026)">
+            <img src="./homepage_files/fig_mcmc_2026.png" class="pub-thumb contain" alt="Latent ODE encoder-decoder emulator architecture" loading="lazy">
+            <span class="pub-thumb-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3M11 8v6M8 11h6"/></svg></span>
+          </button>
+          <div class="pub-info">
+            <div class="pub-meta-top">
+              <span class="badge warm">Preprint · Mar 2026</span>
+            </div>
+            <h3 class="pub-title"><a href="https://arxiv.org/abs/2603.10987" target="_blank" rel="noopener noreferrer">MCMC Informed Neural Emulators for Uncertainty Quantification in Dynamical Systems</a></h3>
+            <div class="pub-authors">Heikki Haario, <strong>Zhi-Song Liu</strong>, Martin Simon and Hendrik Weichel.</div>
+            <div class="pub-venue">arXiv:2603.10987 · Preprint, 2026</div>
+            <div class="pub-links">
+              <a class="pub-link" href="https://arxiv.org/abs/2603.10987" target="_blank" rel="noopener noreferrer">arXiv</a>
+            </div>
+          </div>
+        </article>
       </div>
 
-      <!-- 2025 -->
+      <!-- ════════════════ 2025 ════════════════ -->
       <div class="pub-year-group">
-        <div class="pub-year">2025</div>
-
-        <div class="pub-entry">
-          <img src="./homepage_files/PUFM.jpg" class="pub-thumb" alt="PUFM">
-          <div class="pub-info">
-            <div class="pub-title"><a href="https://arxiv.org/abs/2501.15286" target="_blank" rel="noopener">Efficient Point Clouds Upsampling via Flow Matching</a></div>
-            <div class="pub-authors"><strong>Zhi-Song Liu</strong>, Chenhang He and Lei Li.</div>
-            <div class="pub-venue">AAAI 2026</div>
-            <div class="pub-links">
-              <a class="pub-link" href="https://arxiv.org/abs/2501.15286" target="_blank">PDF</a>
-              <a class="pub-link" href="https://github.com/Holmes-Alan/PUFM" target="_blank">Code</a>
-              <a class="pub-link" href="https://colab.research.google.com/github/Holmes-Alan/PUFM/blob/main/PUFM_test.ipynb" target="_blank">Demo</a>
-            </div>
-          </div>
+        <div class="pub-year">
+          <span>2025</span>
+          <span class="pub-year-count">7 papers</span>
         </div>
 
-        <div class="pub-entry">
-          <div class="pub-thumb-placeholder">No preview</div>
+        <article class="pub-entry" data-topics="operators vision" data-type="preprint">
+          <button type="button" class="pub-thumb-btn" data-caption="PUFM++ — Point Cloud Upsampling via Enhanced Flow Matching (arXiv 2025)">
+            <img src="./homepage_files/fig_pufmpp_2025.jpg" class="pub-thumb contain" alt="PUFM++ enhanced flow matching for sparse point cloud upsampling" loading="lazy">
+            <span class="pub-thumb-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3M11 8v6M8 11h6"/></svg></span>
+          </button>
           <div class="pub-info">
-            <div class="pub-title"><a href="https://arxiv.org/abs/2512.20988" target="_blank" rel="noopener">PUFM++: Point Cloud Upsampling via Enhanced Flow Matching</a></div>
+            <div class="pub-meta-top">
+              <span class="badge warm">Preprint · Dec 2025</span>
+            </div>
+            <h3 class="pub-title"><a href="https://arxiv.org/abs/2512.20988" target="_blank" rel="noopener noreferrer">PUFM++: Point Cloud Upsampling via Enhanced Flow Matching</a></h3>
             <div class="pub-authors"><strong>Zhi-Song Liu</strong>, Chenhang He, Roland Maier and Andreas Rupp.</div>
-            <div class="pub-venue">arXiv:2512.20988 · Preprint (Dec 2025)</div>
+            <div class="pub-venue">arXiv:2512.20988 · Preprint, 2025</div>
             <div class="pub-links">
-              <a class="pub-link" href="https://arxiv.org/abs/2512.20988" target="_blank">arXiv</a>
+              <a class="pub-link" href="https://arxiv.org/abs/2512.20988" target="_blank" rel="noopener noreferrer">arXiv</a>
+              <a class="pub-link" href="https://github.com/Holmes-Alan/Enhanced_PUFM" target="_blank" rel="noopener noreferrer">Code</a>
             </div>
           </div>
-        </div>
+        </article>
 
-        <div class="pub-entry">
-          <div class="pub-thumb-placeholder">No preview</div>
+        <article class="pub-entry" data-topics="atmospheric operators" data-type="conference">
+          <button type="button" class="pub-thumb-btn" data-caption="SPIN-ODE — Stiff Physics-Informed Neural ODE for Chemical Reaction Rate Estimation (ECAI 2025)">
+            <img src="./homepage_files/fig_spinode_2025.png" class="pub-thumb contain" alt="SPIN-ODE chemical concentration trajectory and reaction rate convergence" loading="lazy">
+            <span class="pub-thumb-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3M11 8v6M8 11h6"/></svg></span>
+          </button>
           <div class="pub-info">
-            <div class="pub-title"><a href="https://doi.org/10.3233/faia251040" target="_blank" rel="noopener">SPIN-ODE: Stiff Physics-Informed Neural ODE for Chemical Reaction Rate Estimation</a></div>
+            <div class="pub-meta-top">
+              <span class="badge navy">Conference · ECAI 2025</span>
+            </div>
+            <h3 class="pub-title"><a href="https://doi.org/10.3233/faia251040" target="_blank" rel="noopener noreferrer">SPIN-ODE: Stiff Physics-Informed Neural ODE for Chemical Reaction Rate Estimation</a></h3>
             <div class="pub-authors">Wenqing Peng, <strong>Zhi-Song Liu</strong> and Michael Boy.</div>
-            <div class="pub-venue">ECAI 2025</div>
+            <div class="pub-venue">European Conference on Artificial Intelligence (ECAI), 2025</div>
             <div class="pub-links">
-              <a class="pub-link" href="https://doi.org/10.3233/faia251040" target="_blank">DOI</a>
+              <a class="pub-link" href="https://doi.org/10.3233/faia251040" target="_blank" rel="noopener noreferrer">DOI</a>
+              <a class="pub-link" href="https://arxiv.org/abs/2505.05625" target="_blank" rel="noopener noreferrer">arXiv</a>
             </div>
           </div>
-        </div>
+        </article>
 
-        <div class="pub-entry">
-          <div class="pub-thumb-placeholder">No preview</div>
+        <article class="pub-entry" data-topics="atmospheric" data-type="conference">
+          <button type="button" class="pub-thumb-btn" data-caption="Deep Spatio-Temporal Neural Network for Air Quality Reanalysis — SCIA 2025">
+            <img src="./homepage_files/fig_aqnet_2025.png" class="pub-thumb" alt="AQ-Net PM2.5 spatial reanalysis map over Eastern China" loading="lazy">
+            <span class="pub-thumb-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3M11 8v6M8 11h6"/></svg></span>
+          </button>
           <div class="pub-info">
-            <div class="pub-title"><a href="https://doi.org/10.1007/978-3-031-95911-0_6" target="_blank" rel="noopener">Deep Spatio-Temporal Neural Network for Air Quality Reanalysis</a></div>
+            <div class="pub-meta-top">
+              <span class="badge navy">Conference · SCIA 2025</span>
+            </div>
+            <h3 class="pub-title"><a href="https://doi.org/10.1007/978-3-031-95911-0_6" target="_blank" rel="noopener noreferrer">Deep Spatio-Temporal Neural Network for Air Quality Reanalysis</a></h3>
             <div class="pub-authors">Ammar Kheder, Benjamin Foreback, Lili Wang, <strong>Zhi-Song Liu</strong> and Michael Boy.</div>
-            <div class="pub-venue">Image Analysis, SCIA 2025. Lecture Notes in Computer Science, vol 15725</div>
+            <div class="pub-venue">Scandinavian Conference on Image Analysis (SCIA), LNCS Vol. 15725, pp. 74–87, 2025</div>
             <div class="pub-links">
-              <a class="pub-link" href="https://arxiv.org/abs/2502.11941" target="_blank">PDF</a>
-              <a class="pub-link" href="https://doi.org/10.1007/978-3-031-95911-0_6" target="_blank">DOI</a>
+              <a class="pub-link" href="https://doi.org/10.1007/978-3-031-95911-0_6" target="_blank" rel="noopener noreferrer">DOI</a>
+              <a class="pub-link" href="https://arxiv.org/abs/2502.11941" target="_blank" rel="noopener noreferrer">arXiv</a>
             </div>
           </div>
-        </div>
+        </article>
 
-        <div class="pub-entry">
-          <div class="pub-thumb-placeholder">No preview</div>
+        <article class="pub-entry" data-topics="atmospheric" data-type="journal">
+          <button type="button" class="pub-thumb-btn" data-caption="A Lagrangian View on Severe Haze in Beijing — Atmospheric Environment (2025)">
+            <img src="./homepage_files/fig_atmosenv_2025.jpg" class="pub-thumb contain" alt="FLEXPART-SOSAA Lagrangian haze modeling graphical abstract" loading="lazy">
+            <span class="pub-thumb-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3M11 8v6M8 11h6"/></svg></span>
+          </button>
           <div class="pub-info">
-            <div class="pub-title"><a href="https://doi.org/10.1016/j.atmosenv.2025.121602" target="_blank" rel="noopener">A Lagrangian View on Severe Haze in Beijing: Local and Long-range Sources of Trace Gases and Primary and Secondary Aerosols</a></div>
+            <div class="pub-meta-top">
+              <span class="badge">Journal · Atmospheric Environment</span>
+            </div>
+            <h3 class="pub-title"><a href="https://doi.org/10.1016/j.atmosenv.2025.121602" target="_blank" rel="noopener noreferrer">A Lagrangian View on Severe Haze in Beijing: Local and Long-range Sources of Trace Gases and Primary and Secondary Aerosols</a></h3>
             <div class="pub-authors">Benjamin Foreback, Petri Clusius, Metin Baykara, Alexander Mahura, …, <strong>Zhi-Song Liu</strong>, …, Michael Boy.</div>
-            <div class="pub-venue">Atmospheric Environment, 363, 121602, 2025</div>
+            <div class="pub-venue">Atmospheric Environment, Vol. 363, 121602, 2025</div>
             <div class="pub-links">
-              <a class="pub-link" href="https://doi.org/10.1016/j.atmosenv.2025.121602" target="_blank">DOI</a>
+              <a class="pub-link" href="https://doi.org/10.1016/j.atmosenv.2025.121602" target="_blank" rel="noopener noreferrer">DOI</a>
             </div>
           </div>
-        </div>
+        </article>
 
-        <div class="pub-entry">
-          <div class="pub-thumb-placeholder">No preview</div>
+        <article class="pub-entry" data-topics="vision" data-type="journal">
+          <button type="button" class="pub-thumb-btn" data-caption="SSD-Net: Decomposition Network for Water-Related Optical Image Enhancement — IEEE JSTARS (2025)">
+            <img src="./homepage_files/fig_jstars_2025.png" class="pub-thumb contain" alt="SSD-Net single-scale decomposition network architecture" loading="lazy">
+            <span class="pub-thumb-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3M11 8v6M8 11h6"/></svg></span>
+          </button>
           <div class="pub-info">
-            <div class="pub-title"><a href="https://ieeexplore.ieee.org/abstract/document/11202690" target="_blank" rel="noopener">Point Cloud Processing for Remote Sensing</a></div>
-            <div class="pub-authors"><strong>Zhi-Song Liu</strong> et al.</div>
-            <div class="pub-venue">IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing (JSTARS), 2025</div>
+            <div class="pub-meta-top">
+              <span class="badge">Journal · IEEE JSTARS</span>
+            </div>
+            <h3 class="pub-title"><a href="https://doi.org/10.1109/JSTARS.2025.3621304" target="_blank" rel="noopener noreferrer">Excavate the Potential of Single-Scale Features: A Decomposition Network for Water-Related Optical Image Enhancement</a></h3>
+            <div class="pub-authors">Zheng Cheng, Wen-Yong Wang, Guang-Yong Chen, Ya-Kun Ju, Yihua Cheng, <strong>Zhi-Song Liu</strong>, Yan-Da Meng and Jin-Tao Song.</div>
+            <div class="pub-venue">IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing (JSTARS), Vol. 18, pp. 27163–27176, 2025</div>
             <div class="pub-links">
-              <a class="pub-link" href="https://ieeexplore.ieee.org/abstract/document/11202690" target="_blank">IEEE</a>
+              <a class="pub-link" href="https://doi.org/10.1109/JSTARS.2025.3621304" target="_blank" rel="noopener noreferrer">DOI</a>
+              <a class="pub-link" href="https://arxiv.org/abs/2508.04123" target="_blank" rel="noopener noreferrer">arXiv</a>
+              <a class="pub-link" href="https://ieeexplore.ieee.org/abstract/document/11202690" target="_blank" rel="noopener noreferrer">IEEE</a>
             </div>
           </div>
-        </div>
+        </article>
 
-        <div class="pub-entry">
-          <img src="./homepage_files/chemNN.jpg" class="pub-thumb" alt="ChemNN">
+        <article class="pub-entry" data-topics="atmospheric operators" data-type="journal">
+          <button type="button" class="pub-thumb-btn" data-caption="ChemNN — Neural Networks (2025)">
+            <img src="./homepage_files/chemNN.jpg" class="pub-thumb contain" alt="ChemNN atmospheric chemical ODE emulator" loading="lazy">
+            <span class="pub-thumb-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3M11 8v6M8 11h6"/></svg></span>
+          </button>
           <div class="pub-info">
-            <div class="pub-title"><a href="https://doi.org/10.1016/j.neunet.2024.107106" target="_blank" rel="noopener">Neural Network Emulator for Atmospheric Chemical ODE</a></div>
+            <div class="pub-meta-top">
+              <span class="badge">Journal · Neural Networks</span>
+              <span class="badge teal">Atmospheric AI</span>
+            </div>
+            <h3 class="pub-title"><a href="https://doi.org/10.1016/j.neunet.2024.107106" target="_blank" rel="noopener noreferrer">Neural Network Emulator for Atmospheric Chemical ODE</a></h3>
             <div class="pub-authors"><strong>Zhi-Song Liu</strong>, Petri Clusius and Michael Boy.</div>
-            <div class="pub-venue">Neural Networks, 184, 107106, 2025</div>
+            <div class="pub-venue">Neural Networks, Vol. 184, 107106, 2025</div>
             <div class="pub-links">
-              <a class="pub-link" href="https://arxiv.org/abs/2408.01829" target="_blank">PDF</a>
-              <a class="pub-link" href="https://doi.org/10.1016/j.neunet.2024.107106" target="_blank">DOI</a>
+              <a class="pub-link" href="https://doi.org/10.1016/j.neunet.2024.107106" target="_blank" rel="noopener noreferrer">DOI</a>
+              <a class="pub-link" href="https://arxiv.org/abs/2408.01829" target="_blank" rel="noopener noreferrer">arXiv</a>
             </div>
           </div>
-        </div>
+        </article>
+
+        <article class="pub-entry" data-topics="operators" data-type="preprint">
+          <button type="button" class="pub-thumb-btn" data-caption="Identifying Hidden Parameters in Cellular Automaton With CNN (arXiv 2025)">
+            <img src="./homepage_files/fig_cellular_2025.png" class="pub-thumb contain" alt="CNN architecture for cellular automaton parameter identification" loading="lazy">
+            <span class="pub-thumb-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3M11 8v6M8 11h6"/></svg></span>
+          </button>
+          <div class="pub-info">
+            <div class="pub-meta-top">
+              <span class="badge warm">Preprint · Mar 2025</span>
+            </div>
+            <h3 class="pub-title"><a href="https://arxiv.org/abs/2503.02652" target="_blank" rel="noopener noreferrer">Identifying Hidden Parameters in Cellular Automaton With CNN</a></h3>
+            <div class="pub-authors">Valery Ashu, Heikki Haario, <strong>Zhi-Song Liu</strong> and Andreas Rupp.</div>
+            <div class="pub-venue">arXiv:2503.02652 · Preprint, 2025</div>
+            <div class="pub-links">
+              <a class="pub-link" href="https://arxiv.org/abs/2503.02652" target="_blank" rel="noopener noreferrer">arXiv</a>
+            </div>
+          </div>
+        </article>
       </div>
 
-      <!-- 2024 -->
+      <!-- ════════════════ 2024 ════════════════ -->
       <div class="pub-year-group">
-        <div class="pub-year">2024</div>
+        <div class="pub-year">
+          <span>2024</span>
+          <span class="pub-year-count">4 papers</span>
+        </div>
 
-        <div class="pub-entry">
-          <img src="./homepage_files/funnynet_leo.PNG" class="pub-thumb" alt="FunnyNet-W">
+        <article class="pub-entry" data-topics="vision" data-type="journal">
+          <button type="button" class="pub-thumb-btn" data-caption="FunnyNet-W — International Journal of Computer Vision (2024)">
+            <img src="./homepage_files/funnynet_leo.PNG" class="pub-thumb" alt="FunnyNet-W multimodal humor detection" loading="lazy">
+            <span class="pub-thumb-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3M11 8v6M8 11h6"/></svg></span>
+          </button>
           <div class="pub-info">
-            <div class="pub-title"><a href="https://arxiv.org/pdf/2401.04210.pdf" target="_blank" rel="noopener">FunnyNet-W: Multimodal Learning of Funny Moments in Videos in the Wild</a></div>
+            <div class="pub-meta-top">
+              <span class="badge">Journal · IJCV</span>
+            </div>
+            <h3 class="pub-title"><a href="https://arxiv.org/pdf/2401.04210.pdf" target="_blank" rel="noopener noreferrer">FunnyNet-W: Multimodal Learning of Funny Moments in Videos in the Wild</a></h3>
             <div class="pub-authors"><strong>Zhi-Song Liu</strong>, Robin Courant and Vicky Kalogeiton.</div>
-            <div class="pub-venue">International Journal of Computer Vision, 2024</div>
+            <div class="pub-venue">International Journal of Computer Vision (IJCV), Vol. 132, No. 8, pp. 2885–2906, 2024</div>
             <div class="pub-links">
-              <a class="pub-link" href="https://arxiv.org/pdf/2401.04210.pdf" target="_blank">PDF</a>
+              <a class="pub-link" href="https://arxiv.org/pdf/2401.04210.pdf" target="_blank" rel="noopener noreferrer">PDF</a>
+              <a class="pub-link" href="https://github.com/Holmes-Alan/funnynet" target="_blank" rel="noopener noreferrer">Code</a>
             </div>
           </div>
-        </div>
+        </article>
 
-        <div class="pub-entry">
-          <div class="pub-thumb-placeholder">No preview</div>
+        <article class="pub-entry" data-topics="vision" data-type="conference">
+          <button type="button" class="pub-thumb-btn" data-caption="Equilibrium Transformation for Gamut Expansion and Color Restoration — ECCV 2024">
+            <img src="./homepage_files/ECCV2024.png" class="pub-thumb contain" alt="Equilibrium learning module architecture diagram" loading="lazy">
+            <span class="pub-thumb-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3M11 8v6M8 11h6"/></svg></span>
+          </button>
           <div class="pub-info">
-            <div class="pub-title"><a href="https://doi.org/10.1007/978-3-031-92808-6_1" target="_blank" rel="noopener">Bridging Text and Image for Artist Style Transfer via Contrastive Learning</a></div>
-            <div class="pub-authors"><strong>Zhi-Song Liu</strong>, Li-Wen Wang, Jun Xiao and Vicky Kalogeiton.</div>
-            <div class="pub-venue">Computer Vision – ECCV 2024 Workshops. LNCS vol 15627</div>
-            <div class="pub-links">
-              <a class="pub-link" href="https://doi.org/10.1007/978-3-031-92808-6_1" target="_blank">DOI</a>
+            <div class="pub-meta-top">
+              <span class="badge navy">Conference · ECCV 2024</span>
             </div>
-          </div>
-        </div>
-
-        <div class="pub-entry">
-          <div class="pub-thumb-placeholder">No preview</div>
-          <div class="pub-info">
-            <div class="pub-title"><a href="https://link.springer.com/chapter/10.1007/978-3-031-73007-8_7" target="_blank" rel="noopener">Learning Equilibrium Transformation for Gamut Expansion and Color Restoration</a></div>
+            <h3 class="pub-title"><a href="https://link.springer.com/chapter/10.1007/978-3-031-73007-8_7" target="_blank" rel="noopener noreferrer">Learning Equilibrium Transformation for Gamut Expansion and Color Restoration</a></h3>
             <div class="pub-authors">Jun Xiao, Changjian Shui, <strong>Zhi-Song Liu</strong>, Qian Ye and Kin-Man Lam.</div>
             <div class="pub-venue">European Conference on Computer Vision (ECCV), 2024</div>
             <div class="pub-links">
-              <a class="pub-link" href="https://link.springer.com/chapter/10.1007/978-3-031-73007-8_7" target="_blank">Springer</a>
+              <a class="pub-link" href="https://link.springer.com/chapter/10.1007/978-3-031-73007-8_7" target="_blank" rel="noopener noreferrer">Springer</a>
             </div>
           </div>
-        </div>
+        </article>
+
+        <article class="pub-entry" data-topics="vision" data-type="conference">
+          <button type="button" class="pub-thumb-btn" data-caption="StyleMamba — State Space Model for Efficient Text-Driven Image Style Transfer (ECAI 2024)">
+            <img src="./homepage_files/fig_stylemamba_2024.png" class="pub-thumb contain" alt="StyleMamba text-driven image style transfer comparisons" loading="lazy">
+            <span class="pub-thumb-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3M11 8v6M8 11h6"/></svg></span>
+          </button>
+          <div class="pub-info">
+            <div class="pub-meta-top">
+              <span class="badge navy">Conference · ECAI 2024</span>
+            </div>
+            <h3 class="pub-title"><a href="https://doi.org/10.3233/FAIA240554" target="_blank" rel="noopener noreferrer">StyleMamba: State Space Model for Efficient Text-Driven Image Style Transfer</a></h3>
+            <div class="pub-authors">Zijia Wang and <strong>Zhi-Song Liu</strong>.</div>
+            <div class="pub-venue">European Conference on Artificial Intelligence (ECAI), pp. 721–728, 2024</div>
+            <div class="pub-links">
+              <a class="pub-link" href="https://doi.org/10.3233/FAIA240554" target="_blank" rel="noopener noreferrer">DOI</a>
+              <a class="pub-link" href="https://arxiv.org/abs/2405.05027" target="_blank" rel="noopener noreferrer">arXiv</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="pub-entry" data-topics="vision" data-type="conference">
+          <button type="button" class="pub-thumb-btn" data-caption="TxST / Bridging Text and Image for Artist Style Transfer — ECCV 2024 Workshops">
+            <img src="./homepage_files/TxST.PNG" class="pub-thumb contain" alt="Text-guided contrastive artist style transfer" loading="lazy">
+            <span class="pub-thumb-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3M11 8v6M8 11h6"/></svg></span>
+          </button>
+          <div class="pub-info">
+            <div class="pub-meta-top">
+              <span class="badge navy">Workshop · ECCV 2024</span>
+            </div>
+            <h3 class="pub-title"><a href="https://doi.org/10.1007/978-3-031-92808-6_1" target="_blank" rel="noopener noreferrer">Bridging Text and Image for Artist Style Transfer via Contrastive Learning</a></h3>
+            <div class="pub-authors"><strong>Zhi-Song Liu</strong>, Li-Wen Wang, Jun Xiao and Vicky Kalogeiton.</div>
+            <div class="pub-venue">Computer Vision – ECCV 2024 Workshops, LNCS Vol. 15627, 2024</div>
+            <div class="pub-links">
+              <a class="pub-link" href="https://doi.org/10.1007/978-3-031-92808-6_1" target="_blank" rel="noopener noreferrer">DOI</a>
+              <a class="pub-link" href="https://github.com/Holmes-Alan/TxST" target="_blank" rel="noopener noreferrer">Code</a>
+              <a class="pub-link" href="https://colab.research.google.com/drive/1RO_gZBqSHoNWt-lo8oaw5NBI2E3dXASi?usp=sharing" target="_blank" rel="noopener noreferrer">Demo</a>
+            </div>
+          </div>
+        </article>
       </div>
 
-      <!-- 2023 -->
+      <!-- ════════════════ 2023 ════════════════ -->
       <div class="pub-year-group">
-        <div class="pub-year">2023</div>
+        <div class="pub-year">
+          <span>2023</span>
+          <span class="pub-year-count">1 paper</span>
+        </div>
 
-        <div class="pub-entry">
-          <div class="pub-thumb-placeholder">No preview</div>
+        <article class="pub-entry no-thumb" data-topics="vision" data-type="conference">
           <div class="pub-info">
-            <div class="pub-title"><a href="https://2023.ieeeicip.org/" target="_blank" rel="noopener">3 papers at IEEE International Conference on Image Processing (ICIP 2023)</a></div>
-            <div class="pub-authors"><strong>Zhi-Song Liu</strong>, Zijia Wang, Zhen Jia et al.</div>
-            <div class="pub-venue">IEEE ICIP, Kuala Lumpur, 2023</div>
+            <div class="pub-meta-top">
+              <span class="badge navy">Conference · IEEE ICIP 2023</span>
+            </div>
+            <h3 class="pub-title"><a href="https://doi.org/10.1109/ICIP51091.2023.10222108" target="_blank" rel="noopener noreferrer">The Oil and Water Separation Phenomenon Inspired Loss for Feature Learning (and 2 companion ICIP 2023 papers)</a></h3>
+            <div class="pub-authors">Zijia Wang, Wenbin Yang, <strong>Zhi-Song Liu</strong>, Jiacheng Ni, Qiang Chen and Zhen Jia.</div>
+            <div class="pub-venue">IEEE International Conference on Image Processing (ICIP), pp. 1510–1514, Kuala Lumpur, 2023</div>
             <div class="pub-links">
-              <a class="pub-link" href="https://2023.ieeeicip.org/" target="_blank">Venue</a>
+              <a class="pub-link" href="https://doi.org/10.1109/ICIP51091.2023.10222108" target="_blank" rel="noopener noreferrer">DOI</a>
+              <a class="pub-link" href="https://2023.ieeeicip.org/" target="_blank" rel="noopener noreferrer">Venue</a>
             </div>
           </div>
-        </div>
+        </article>
       </div>
 
-      <!-- 2022 -->
+      <!-- ════════════════ 2022 ════════════════ -->
       <div class="pub-year-group">
-        <div class="pub-year">2022</div>
-
-        <div class="pub-entry">
-          <img src="./homepage_files/TxST.PNG" class="pub-thumb" alt="TxST">
-          <div class="pub-info">
-            <div class="pub-title"><a href="https://openreview.net/pdf?id=UZ8iixeVQr" target="_blank" rel="noopener">Artist-aware Image Style Transfer via Text Guided Contrastive Learning</a></div>
-            <div class="pub-authors"><strong>Zhi-Song Liu</strong>, Li-Wen Wang, Vicky Kalogeiton and Wan-Chi Siu.</div>
-            <div class="pub-venue">CVPR 2023 (Submitted)</div>
-            <div class="pub-links">
-              <a class="pub-link" href="https://openreview.net/pdf?id=UZ8iixeVQr" target="_blank">PDF</a>
-              <a class="pub-link" href="https://github.com/Holmes-Alan/TxST" target="_blank">Code</a>
-              <a class="pub-link" href="https://colab.research.google.com/drive/1RO_gZBqSHoNWt-lo8oaw5NBI2E3dXASi?usp=sharing" target="_blank">Demo</a>
-            </div>
-          </div>
+        <div class="pub-year">
+          <span>2022</span>
+          <span class="pub-year-count">5 papers</span>
         </div>
 
-        <div class="pub-entry">
-          <img src="./homepage_files/funnynet_leo.PNG" class="pub-thumb" alt="FunnyNet">
+        <article class="pub-entry" data-topics="vision" data-type="conference">
+          <button type="button" class="pub-thumb-btn" data-caption="FunnyNet — ACCV 2022 (Best Student Award Honorable Mention)">
+            <img src="./homepage_files/funnynet_leo.PNG" class="pub-thumb" alt="FunnyNet audiovisual learning" loading="lazy">
+            <span class="pub-thumb-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3M11 8v6M8 11h6"/></svg></span>
+          </button>
           <div class="pub-info">
-            <div class="pub-award">🏅 Best Student Award Honorable Mention</div>
-            <div class="pub-title"><a href="https://www.lix.polytechnique.fr/vista/projects/2022_accv_liu/" target="_blank" rel="noopener">FunnyNet: Audiovisual Learning of Funny Moments in Videos</a></div>
-            <div class="pub-authors"><strong>Zhi-Song Liu</strong>, Robin Courant, Vicky Kalogeiton.</div>
+            <div class="pub-meta-top">
+              <span class="badge navy">Conference · ACCV 2022</span>
+              <span class="pub-award">★ Best Student Award Honorable Mention</span>
+            </div>
+            <h3 class="pub-title"><a href="https://www.lix.polytechnique.fr/vista/projects/2022_accv_liu/" target="_blank" rel="noopener noreferrer">FunnyNet: Audiovisual Learning of Funny Moments in Videos</a></h3>
+            <div class="pub-authors"><strong>Zhi-Song Liu</strong>, Robin Courant and Vicky Kalogeiton.</div>
             <div class="pub-venue">Asian Conference on Computer Vision (ACCV), 2022</div>
             <div class="pub-links">
-              <a class="pub-link" href="https://openaccess.thecvf.com/content/ACCV2022/papers/Liu_FunnyNet_Audiovisual_Learning_of_Funny_Moments_in_Videos_ACCV_2022_paper.pdf" target="_blank">PDF</a>
-              <a class="pub-link" href="https://www.lix.polytechnique.fr/vista/projects/2022_accv_liu/" target="_blank">Project</a>
-              <a class="pub-link" href="https://github.com/Holmes-Alan/funnynet" target="_blank">Code</a>
+              <a class="pub-link" href="https://openaccess.thecvf.com/content/ACCV2022/papers/Liu_FunnyNet_Audiovisual_Learning_of_Funny_Moments_in_Videos_ACCV_2022_paper.pdf" target="_blank" rel="noopener noreferrer">PDF</a>
+              <a class="pub-link" href="https://www.lix.polytechnique.fr/vista/projects/2022_accv_liu/" target="_blank" rel="noopener noreferrer">Project</a>
+              <a class="pub-link" href="https://github.com/Holmes-Alan/funnynet" target="_blank" rel="noopener noreferrer">Code</a>
             </div>
           </div>
-        </div>
+        </article>
 
-        <div class="pub-entry">
-          <img src="./homepage_files/object_centric_logo.PNG" class="pub-thumb" alt="Object Centric">
+        <article class="pub-entry" data-topics="vision" data-type="conference">
+          <button type="button" class="pub-thumb-btn" data-caption="Object Centric Point Sets Feature Learning — ACCV 2022 Workshops">
+            <img src="./homepage_files/object_centric_logo.PNG" class="pub-thumb contain" alt="Object centric point sets feature learning" loading="lazy">
+            <span class="pub-thumb-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3M11 8v6M8 11h6"/></svg></span>
+          </button>
           <div class="pub-info">
-            <div class="pub-title"><a href="https://openaccess.thecvf.com/content/ACCV2022W/MLCSA/papers/Wang_Object_Centric_Point_Sets_Feature_Learning_with_Matrix_Decomposition_ACCVW_2022_paper.pdf" target="_blank" rel="noopener">Object Centric Point Sets Feature Learning with Matrix Decomposition</a></div>
+            <div class="pub-meta-top">
+              <span class="badge navy">Workshop · ACCV 2022</span>
+            </div>
+            <h3 class="pub-title"><a href="https://openaccess.thecvf.com/content/ACCV2022W/MLCSA/papers/Wang_Object_Centric_Point_Sets_Feature_Learning_with_Matrix_Decomposition_ACCVW_2022_paper.pdf" target="_blank" rel="noopener noreferrer">Object Centric Point Sets Feature Learning with Matrix Decomposition</a></h3>
             <div class="pub-authors">Zijia Wang, Wenbin Yang, <strong>Zhi-Song Liu</strong>, Qiang Chen, Jiacheng Ni and Zhen Jia.</div>
-            <div class="pub-venue">Asian Conference on Computer Vision (ACCV), 2022</div>
+            <div class="pub-venue">Asian Conference on Computer Vision (ACCV) Workshops, 2022</div>
             <div class="pub-links">
-              <a class="pub-link" href="https://openaccess.thecvf.com/content/ACCV2022W/MLCSA/papers/Wang_Object_Centric_Point_Sets_Feature_Learning_with_Matrix_Decomposition_ACCVW_2022_paper.pdf" target="_blank">PDF</a>
+              <a class="pub-link" href="https://openaccess.thecvf.com/content/ACCV2022W/MLCSA/papers/Wang_Object_Centric_Point_Sets_Feature_Learning_with_Matrix_Decomposition_ACCVW_2022_paper.pdf" target="_blank" rel="noopener noreferrer">PDF</a>
             </div>
           </div>
-        </div>
+        </article>
 
-        <div class="pub-entry">
-          <img src="./homepage_files/gift_from_nature_logo.PNG" class="pub-thumb" alt="Gift from Nature">
+        <article class="pub-entry" data-topics="vision" data-type="conference">
+          <button type="button" class="pub-thumb-btn" data-caption="Gift from Nature — ACCV 2022 Workshops">
+            <img src="./homepage_files/gift_from_nature_logo.PNG" class="pub-thumb contain" alt="Gift from Nature dataset distillation" loading="lazy">
+            <span class="pub-thumb-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3M11 8v6M8 11h6"/></svg></span>
+          </button>
           <div class="pub-info">
-            <div class="pub-title"><a href="https://openaccess.thecvf.com/content/ACCV2022W/MLCSA/papers/Wang_Gift_from_nature_Potential_Energy_Minimization_for_explainable_dataset_distillation_ACCVW_2022_paper.pdf" target="_blank" rel="noopener">Gift from Nature: Potential Energy Minimization for Explainable Dataset Distillation</a></div>
+            <div class="pub-meta-top">
+              <span class="badge navy">Workshop · ACCV 2022</span>
+            </div>
+            <h3 class="pub-title"><a href="https://openaccess.thecvf.com/content/ACCV2022W/MLCSA/papers/Wang_Gift_from_nature_Potential_Energy_Minimization_for_explainable_dataset_distillation_ACCVW_2022_paper.pdf" target="_blank" rel="noopener noreferrer">Gift from Nature: Potential Energy Minimization for Explainable Dataset Distillation</a></h3>
             <div class="pub-authors">Zijia Wang, Wenbin Yang, <strong>Zhi-Song Liu</strong>, Qiang Chen, Jiacheng Ni and Zhen Jia.</div>
-            <div class="pub-venue">Asian Conference on Computer Vision (ACCV), 2022</div>
+            <div class="pub-venue">Asian Conference on Computer Vision (ACCV) Workshops, 2022</div>
             <div class="pub-links">
-              <a class="pub-link" href="https://openaccess.thecvf.com/content/ACCV2022W/MLCSA/papers/Wang_Gift_from_nature_Potential_Energy_Minimization_for_explainable_dataset_distillation_ACCVW_2022_paper.pdf" target="_blank">PDF</a>
+              <a class="pub-link" href="https://openaccess.thecvf.com/content/ACCV2022W/MLCSA/papers/Wang_Gift_from_nature_Potential_Energy_Minimization_for_explainable_dataset_distillation_ACCVW_2022_paper.pdf" target="_blank" rel="noopener noreferrer">PDF</a>
             </div>
           </div>
-        </div>
+        </article>
 
-        <div class="pub-entry">
-          <div class="pub-thumb-placeholder">No preview</div>
+        <article class="pub-entry" data-topics="vision" data-type="conference">
+          <button type="button" class="pub-thumb-btn" data-caption="Uncertainty-Aware Self-Training with EM Basis Transformation — NeurIPS 2022 ML4AD Workshop">
+            <img src="./homepage_files/uncertainty_aware_logo.PNG" class="pub-thumb contain" alt="Uncertainty-aware self-training EM basis transformation pipeline" loading="lazy">
+            <span class="pub-thumb-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3M11 8v6M8 11h6"/></svg></span>
+          </button>
           <div class="pub-info">
-            <div class="pub-title">2 papers at NeurIPS 2022 Machine Learning for Autonomous Driving Workshop</div>
-            <div class="pub-authors"><strong>Zhi-Song Liu</strong> et al.</div>
-            <div class="pub-venue">NeurIPS 2022 Workshop</div>
+            <div class="pub-meta-top">
+              <span class="badge navy">Workshop · NeurIPS 2022</span>
+            </div>
+            <h3 class="pub-title"><a href="https://ml4ad.github.io/" target="_blank" rel="noopener noreferrer">Uncertainty-Aware Self-Training with Expectation Maximization Basis Transformation</a></h3>
+            <div class="pub-authors">Zijia Wang, Wenbin Yang, <strong>Zhi-Song Liu</strong> and Zhen Jia.</div>
+            <div class="pub-venue">NeurIPS 2022 Machine Learning for Autonomous Driving (ML4AD) Workshop, 2022</div>
             <div class="pub-links">
-              <a class="pub-link" href="https://ml4ad.github.io/" target="_blank">Venue</a>
+              <a class="pub-link" href="https://ml4ad.github.io/" target="_blank" rel="noopener noreferrer">Workshop</a>
             </div>
           </div>
-        </div>
+        </article>
+
+        <article class="pub-entry" data-topics="vision" data-type="conference">
+          <button type="button" class="pub-thumb-btn" data-caption="Potential Energy based Mixture Model for Noisy Label Learning — NeurIPS 2022 ML4AD Workshop">
+            <img src="./homepage_files/potential_energy_logo.PNG" class="pub-thumb contain" alt="Potential energy mixture model for robust classification" loading="lazy">
+            <span class="pub-thumb-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3M11 8v6M8 11h6"/></svg></span>
+          </button>
+          <div class="pub-info">
+            <div class="pub-meta-top">
+              <span class="badge navy">Workshop · NeurIPS 2022</span>
+            </div>
+            <h3 class="pub-title"><a href="https://ml4ad.github.io/" target="_blank" rel="noopener noreferrer">Potential Energy based Mixture Model for Noisy Label Learning</a></h3>
+            <div class="pub-authors">Zijia Wang, Wenbin Yang, <strong>Zhi-Song Liu</strong> and Zhen Jia.</div>
+            <div class="pub-venue">NeurIPS 2022 Machine Learning for Autonomous Driving (ML4AD) Workshop, 2022</div>
+            <div class="pub-links">
+              <a class="pub-link" href="https://ml4ad.github.io/" target="_blank" rel="noopener noreferrer">Workshop</a>
+            </div>
+          </div>
+        </article>
       </div>
 
-      <!-- 2021 -->
+      <!-- ════════════════ 2021 ════════════════ -->
       <div class="pub-year-group">
-        <div class="pub-year">2021</div>
+        <div class="pub-year">
+          <span>2021</span>
+          <span class="pub-year-count">2 papers</span>
+        </div>
 
-        <div class="pub-entry">
-          <img src="./homepage_files/ABPN.png" class="pub-thumb" alt="ABPN">
+        <article class="pub-entry" data-topics="vision" data-type="conference">
+          <button type="button" class="pub-thumb-btn" data-caption="ABPN — CVPR 2021">
+            <img src="./homepage_files/ABPN.png" class="pub-thumb contain" alt="ABPN adaptive blend pyramid network" loading="lazy">
+            <span class="pub-thumb-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3M11 8v6M8 11h6"/></svg></span>
+          </button>
           <div class="pub-info">
-            <div class="pub-title"><a href="https://arxiv.org/abs/2105.02825" target="_blank" rel="noopener">ABPN: Adaptive Blend Pyramid Network for Real-Time Local Retouching of Ultra High-Resolution Photo</a></div>
+            <div class="pub-meta-top">
+              <span class="badge navy">Conference · CVPR 2021</span>
+            </div>
+            <h3 class="pub-title"><a href="https://arxiv.org/abs/2105.02825" target="_blank" rel="noopener noreferrer">ABPN: Adaptive Blend Pyramid Network for Real-Time Local Retouching of Ultra High-Resolution Photo</a></h3>
             <div class="pub-authors"><strong>Zhi-Song Liu</strong>, Wan-Chi Siu, Li-Wen Wang, Chu-Tak Li, Marie-Paule Cani and Yui-Lam Chan.</div>
-            <div class="pub-venue">IEEE Conference on Computer Vision and Pattern Recognition (CVPR), 2021</div>
+            <div class="pub-venue">IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), 2021</div>
             <div class="pub-links">
-              <a class="pub-link" href="https://arxiv.org/abs/2105.02825" target="_blank">PDF</a>
-              <a class="pub-link" href="https://github.com/Holmes-Alan/ABPN" target="_blank">Code</a>
+              <a class="pub-link" href="https://arxiv.org/abs/2105.02825" target="_blank" rel="noopener noreferrer">PDF</a>
+              <a class="pub-link" href="https://github.com/Holmes-Alan/ABPN" target="_blank" rel="noopener noreferrer">Code</a>
             </div>
           </div>
-        </div>
-      </div>
+        </article>
 
-      <!-- 2020 -->
-      <div class="pub-year-group">
-        <div class="pub-year">2020</div>
-
-        <div class="pub-entry">
-          <img src="./homepage_files/dSRVAE.png" class="pub-thumb" alt="dSRVAE">
+        <article class="pub-entry" data-topics="vision" data-type="journal">
+          <button type="button" class="pub-thumb-btn" data-caption="dSRVAE — IEEE Signal Processing Letters (2021)">
+            <img src="./homepage_files/dSRVAE.png" class="pub-thumb contain" alt="dSRVAE blind image super-resolution" loading="lazy">
+            <span class="pub-thumb-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3M11 8v6M8 11h6"/></svg></span>
+          </button>
           <div class="pub-info">
-            <div class="pub-title"><a href="https://arxiv.org/abs/2009.14530" target="_blank" rel="noopener">Deep Blind Image Super-resolution via Coupled Noise Estimation</a></div>
+            <div class="pub-meta-top">
+              <span class="badge">Journal · IEEE SPL</span>
+            </div>
+            <h3 class="pub-title"><a href="https://arxiv.org/abs/2009.14530" target="_blank" rel="noopener noreferrer">Deep Blind Image Super-Resolution via Coupled Noise Estimation</a></h3>
             <div class="pub-authors"><strong>Zhi-Song Liu</strong>, Wan-Chi Siu and Yui-Lam Chan.</div>
             <div class="pub-venue">IEEE Signal Processing Letters, 2021</div>
             <div class="pub-links">
-              <a class="pub-link" href="https://arxiv.org/abs/2009.14530" target="_blank">PDF</a>
-              <a class="pub-link" href="https://github.com/Holmes-Alan/dSRVAE" target="_blank">Code</a>
+              <a class="pub-link" href="https://arxiv.org/abs/2009.14530" target="_blank" rel="noopener noreferrer">PDF</a>
+              <a class="pub-link" href="https://github.com/Holmes-Alan/dSRVAE" target="_blank" rel="noopener noreferrer">Code</a>
             </div>
           </div>
+        </article>
+      </div>
+
+      <!-- ════════════════ 2020 ════════════════ -->
+      <div class="pub-year-group">
+        <div class="pub-year">
+          <span>2020</span>
+          <span class="pub-year-count">3 papers</span>
         </div>
 
-        <div class="pub-entry">
-          <img src="./homepage_files/DeepGIN.png" class="pub-thumb" alt="DeepGIN">
+        <article class="pub-entry" data-topics="vision" data-type="conference">
+          <button type="button" class="pub-thumb-btn" data-caption="ST-VAE — ACM Multimedia (2020)">
+            <img src="./homepage_files/multi_st.png" class="pub-thumb contain" alt="ST-VAE multi-adaptation style transfer architecture" loading="lazy">
+            <span class="pub-thumb-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3M11 8v6M8 11h6"/></svg></span>
+          </button>
           <div class="pub-info">
-            <div class="pub-title"><a href="https://arxiv.org/abs/2008.10480" target="_blank" rel="noopener">DeepGIN: Deep Generative Inpainting Network for Extreme Image Inpainting</a></div>
-            <div class="pub-authors">Chu-Tak Li, Wan-Chi Siu, <strong>Zhi-Song Liu</strong>, Li-Wen Wang and Daniel P.K. Lun.</div>
-            <div class="pub-venue">European Conference on Computer Vision (ECCV) Workshops, 2020</div>
-            <div class="pub-links">
-              <a class="pub-link" href="https://arxiv.org/abs/2008.10480" target="_blank">PDF</a>
-              <a class="pub-link" href="https://github.com/rlct1/DeepGIN" target="_blank">Code</a>
+            <div class="pub-meta-top">
+              <span class="badge navy">Conference · ACM MM 2020</span>
             </div>
-          </div>
-        </div>
-
-        <div class="pub-entry">
-          <img src="./homepage_files/DLN.png" class="pub-thumb" alt="DLN">
-          <div class="pub-info">
-            <div class="pub-title"><a href="https://arxiv.org/abs/2008.00682" target="_blank" rel="noopener">Deep Relighting Networks for Image Light Source Manipulation</a></div>
-            <div class="pub-authors">Li-Wen Wang, Wan-Chi Siu, <strong>Zhi-Song Liu</strong>, Chu-Tak Li and Daniel P.K. Lun.</div>
-            <div class="pub-venue">European Conference on Computer Vision (ECCV) Workshops, 2020</div>
-            <div class="pub-links">
-              <a class="pub-link" href="https://arxiv.org/abs/2008.00682" target="_blank">PDF</a>
-              <a class="pub-link" href="https://github.com/WangLiwen1994/DLN" target="_blank">Code</a>
-            </div>
-          </div>
-        </div>
-
-        <div class="pub-entry">
-          <img src="./homepage_files/ST-VAE.png" class="pub-thumb" alt="ST-VAE">
-          <div class="pub-info">
-            <div class="pub-title"><a href="https://arxiv.org/abs/2008.04227" target="_blank" rel="noopener">Arbitrary Style Transfer via Multi-Adaptation Network</a></div>
+            <h3 class="pub-title"><a href="https://arxiv.org/abs/2008.04227" target="_blank" rel="noopener noreferrer">Arbitrary Style Transfer via Multi-Adaptation Network</a></h3>
             <div class="pub-authors"><strong>Zhi-Song Liu</strong>, Li-Wen Wang and Chu-Tak Li.</div>
-            <div class="pub-venue">ACM International Conference on Multimedia (ACM-MM), 2020</div>
+            <div class="pub-venue">ACM International Conference on Multimedia (ACM MM), 2020</div>
             <div class="pub-links">
-              <a class="pub-link" href="https://arxiv.org/abs/2008.04227" target="_blank">PDF</a>
-              <a class="pub-link" href="https://github.com/Holmes-Alan/ST-VAE" target="_blank">Code</a>
+              <a class="pub-link" href="https://arxiv.org/abs/2008.04227" target="_blank" rel="noopener noreferrer">PDF</a>
+              <a class="pub-link" href="https://github.com/Holmes-Alan/ST-VAE" target="_blank" rel="noopener noreferrer">Code</a>
             </div>
           </div>
-        </div>
+        </article>
+
+        <article class="pub-entry" data-topics="vision" data-type="conference">
+          <button type="button" class="pub-thumb-btn" data-caption="DeepGIN — ECCV 2020 Workshops">
+            <img src="./homepage_files/DeepGIN.png" class="pub-thumb contain" alt="DeepGIN extreme image inpainting" loading="lazy">
+            <span class="pub-thumb-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3M11 8v6M8 11h6"/></svg></span>
+          </button>
+          <div class="pub-info">
+            <div class="pub-meta-top">
+              <span class="badge navy">Workshop · ECCV 2020</span>
+            </div>
+            <h3 class="pub-title"><a href="https://arxiv.org/abs/2008.10480" target="_blank" rel="noopener noreferrer">DeepGIN: Deep Generative Inpainting Network for Extreme Image Inpainting</a></h3>
+            <div class="pub-authors">Chu-Tak Li, Wan-Chi Siu, <strong>Zhi-Song Liu</strong>, Li-Wen Wang and Daniel P. K. Lun.</div>
+            <div class="pub-venue">European Conference on Computer Vision (ECCV) Workshops, 2020</div>
+            <div class="pub-links">
+              <a class="pub-link" href="https://arxiv.org/abs/2008.10480" target="_blank" rel="noopener noreferrer">PDF</a>
+              <a class="pub-link" href="https://github.com/rlct1/DeepGIN" target="_blank" rel="noopener noreferrer">Code</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="pub-entry" data-topics="vision" data-type="conference">
+          <button type="button" class="pub-thumb-btn" data-caption="DLN — ECCV 2020 Workshops">
+            <img src="./homepage_files/DLN.png" class="pub-thumb contain" alt="Deep Relighting Networks" loading="lazy">
+            <span class="pub-thumb-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3M11 8v6M8 11h6"/></svg></span>
+          </button>
+          <div class="pub-info">
+            <div class="pub-meta-top">
+              <span class="badge navy">Workshop · ECCV 2020</span>
+            </div>
+            <h3 class="pub-title"><a href="https://arxiv.org/abs/2008.00682" target="_blank" rel="noopener noreferrer">Deep Relighting Networks for Image Light Source Manipulation</a></h3>
+            <div class="pub-authors">Li-Wen Wang, Wan-Chi Siu, <strong>Zhi-Song Liu</strong>, Chu-Tak Li and Daniel P. K. Lun.</div>
+            <div class="pub-venue">European Conference on Computer Vision (ECCV) Workshops, 2020</div>
+            <div class="pub-links">
+              <a class="pub-link" href="https://arxiv.org/abs/2008.00682" target="_blank" rel="noopener noreferrer">PDF</a>
+              <a class="pub-link" href="https://github.com/WangLiwen1994/DLN" target="_blank" rel="noopener noreferrer">Code</a>
+            </div>
+          </div>
+        </article>
       </div>
 
-      <!-- 2019 -->
+      <!-- ════════════════ 2019 ════════════════ -->
       <div class="pub-year-group">
-        <div class="pub-year">2019</div>
+        <div class="pub-year">
+          <span>2019</span>
+          <span class="pub-year-count">1 paper</span>
+        </div>
 
-        <div class="pub-entry">
-          <img src="./homepage_files/HBPN.png" class="pub-thumb" alt="HBPN">
+        <article class="pub-entry" data-topics="vision" data-type="conference">
+          <button type="button" class="pub-thumb-btn" data-caption="HBPN — CVPR 2019 Workshops">
+            <img src="./homepage_files/HBPN.png" class="pub-thumb contain" alt="HBPN hierarchical back projection network" loading="lazy">
+            <span class="pub-thumb-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3M11 8v6M8 11h6"/></svg></span>
+          </button>
           <div class="pub-info">
-            <div class="pub-award">🏆 Top rank on Urban100, BSD100 and Manga109</div>
-            <div class="pub-title"><a href="https://arxiv.org/abs/1906.06874" target="_blank" rel="noopener">Hierarchical Back Projection Network for Image Super-Resolution</a></div>
+            <div class="pub-meta-top">
+              <span class="badge navy">Workshop · CVPR 2019</span>
+              <span class="pub-award">★ Top rank on Urban100, BSD100 &amp; Manga109</span>
+            </div>
+            <h3 class="pub-title"><a href="https://arxiv.org/abs/1906.06874" target="_blank" rel="noopener noreferrer">Hierarchical Back Projection Network for Image Super-Resolution</a></h3>
             <div class="pub-authors"><strong>Zhi-Song Liu</strong>, Li-Wen Wang, Chu-Tak Li and Wan-Chi Siu.</div>
-            <div class="pub-venue">IEEE CVPR Workshops, 2019</div>
+            <div class="pub-venue">IEEE/CVF CVPR Workshops, 2019</div>
             <div class="pub-links">
-              <a class="pub-link" href="https://arxiv.org/abs/1906.06874" target="_blank">PDF</a>
-              <a class="pub-link" href="https://github.com/Holmes-Alan/HBPN" target="_blank">Code</a>
-              <a class="pub-link" href="https://paperswithcode.com/paper/hierarchical-back-projection-network-for" target="_blank">PapersWithCode</a>
+              <a class="pub-link" href="https://arxiv.org/abs/1906.06874" target="_blank" rel="noopener noreferrer">PDF</a>
+              <a class="pub-link" href="https://github.com/Holmes-Alan/HBPN" target="_blank" rel="noopener noreferrer">Code</a>
+              <a class="pub-link" href="https://paperswithcode.com/paper/hierarchical-back-projection-network-for" target="_blank" rel="noopener noreferrer">PapersWithCode</a>
             </div>
           </div>
-        </div>
+        </article>
       </div>
 
-      <!-- 2018 -->
+      <!-- ════════════════ 2018 ════════════════ -->
       <div class="pub-year-group">
-        <div class="pub-year">2018</div>
+        <div class="pub-year">
+          <span>2018</span>
+          <span class="pub-year-count">2 papers</span>
+        </div>
 
-        <div class="pub-entry">
-          <img src="./homepage_files/cascaded_RF.PNG" class="pub-thumb" alt="Cascaded RF">
+        <article class="pub-entry" data-topics="vision" data-type="conference">
+          <button type="button" class="pub-thumb-btn" data-caption="Cascaded Random Forests for Fast Image Super-Resolution — IEEE ICIP 2018">
+            <img src="./homepage_files/cascaded_RF.PNG" class="pub-thumb contain" alt="Cascaded random forests super-resolution" loading="lazy">
+            <span class="pub-thumb-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3M11 8v6M8 11h6"/></svg></span>
+          </button>
           <div class="pub-info">
-            <div class="pub-title"><a href="https://ieeexplore.ieee.org/document/8451349" target="_blank" rel="noopener">Cascaded Random Forests for Fast Image Super-Resolution</a></div>
+            <div class="pub-meta-top">
+              <span class="badge navy">Conference · IEEE ICIP 2018</span>
+            </div>
+            <h3 class="pub-title"><a href="https://ieeexplore.ieee.org/document/8451349" target="_blank" rel="noopener noreferrer">Cascaded Random Forests for Fast Image Super-Resolution</a></h3>
             <div class="pub-authors"><strong>Zhi-Song Liu</strong> and Wan-Chi Siu.</div>
             <div class="pub-venue">IEEE International Conference on Image Processing (ICIP), 2018</div>
             <div class="pub-links">
-              <a class="pub-link" href="https://ieeexplore.ieee.org/document/8451349" target="_blank">PDF</a>
+              <a class="pub-link" href="https://ieeexplore.ieee.org/document/8451349" target="_blank" rel="noopener noreferrer">IEEE</a>
             </div>
           </div>
-        </div>
+        </article>
 
-        <div class="pub-entry">
-          <img src="./homepage_files/joint_sr.PNG" class="pub-thumb" alt="Joint SR">
+        <article class="pub-entry" data-topics="vision" data-type="conference">
+          <button type="button" class="pub-thumb-btn" data-caption="Joint Back Projection and Residual Networks — IEEE APSIPA-ASC 2018">
+            <img src="./homepage_files/joint_sr.PNG" class="pub-thumb contain" alt="Joint back projection and residual networks" loading="lazy">
+            <span class="pub-thumb-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3M11 8v6M8 11h6"/></svg></span>
+          </button>
           <div class="pub-info">
-            <div class="pub-title"><a href="https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=8659476" target="_blank" rel="noopener">Joint Back Projection and Residual Networks for Efficient Image Super-Resolution</a></div>
+            <div class="pub-meta-top">
+              <span class="badge navy">Conference · APSIPA-ASC 2018</span>
+            </div>
+            <h3 class="pub-title"><a href="https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=8659476" target="_blank" rel="noopener noreferrer">Joint Back Projection and Residual Networks for Efficient Image Super-Resolution</a></h3>
             <div class="pub-authors"><strong>Zhi-Song Liu</strong>, Wan-Chi Siu and Yui-Lam Chan.</div>
             <div class="pub-venue">IEEE APSIPA-ASC, 2018</div>
             <div class="pub-links">
-              <a class="pub-link" href="https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=8659476" target="_blank">PDF</a>
+              <a class="pub-link" href="https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=8659476" target="_blank" rel="noopener noreferrer">IEEE</a>
             </div>
           </div>
-        </div>
+        </article>
       </div>
 
-      <!-- 2017 -->
+      <!-- ════════════════ 2017 ════════════════ -->
       <div class="pub-year-group">
-        <div class="pub-year">2017</div>
+        <div class="pub-year">
+          <span>2017</span>
+          <span class="pub-year-count">2 papers</span>
+        </div>
 
-        <div class="pub-entry">
-          <img src="./homepage_files/fast_RF.PNG" class="pub-thumb" alt="Fast RF">
+        <article class="pub-entry" data-topics="vision" data-type="conference">
+          <button type="button" class="pub-thumb-btn" data-caption="Fast Image Super-Resolution via Randomized Multi-split Forests — IEEE ISCAS 2017">
+            <img src="./homepage_files/fast_RF.PNG" class="pub-thumb contain" alt="Randomized multi-split forests super-resolution" loading="lazy">
+            <span class="pub-thumb-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3M11 8v6M8 11h6"/></svg></span>
+          </button>
           <div class="pub-info">
-            <div class="pub-title"><a href="https://ieeexplore.ieee.org/abstract/document/8050991" target="_blank" rel="noopener">Fast Image Super-Resolution via Randomized Multi-split Forests</a></div>
+            <div class="pub-meta-top">
+              <span class="badge navy">Conference · IEEE ISCAS 2017</span>
+            </div>
+            <h3 class="pub-title"><a href="https://ieeexplore.ieee.org/abstract/document/8050991" target="_blank" rel="noopener noreferrer">Fast Image Super-Resolution via Randomized Multi-split Forests</a></h3>
             <div class="pub-authors"><strong>Zhi-Song Liu</strong>, Wan-Chi Siu and Yui-Lam Chan.</div>
-            <div class="pub-venue">IEEE ISCAS, 2017</div>
+            <div class="pub-venue">IEEE International Symposium on Circuits and Systems (ISCAS), 2017</div>
             <div class="pub-links">
-              <a class="pub-link" href="https://ieeexplore.ieee.org/abstract/document/8050991" target="_blank">PDF</a>
+              <a class="pub-link" href="https://ieeexplore.ieee.org/abstract/document/8050991" target="_blank" rel="noopener noreferrer">IEEE</a>
             </div>
           </div>
-        </div>
+        </article>
 
-        <div class="pub-entry">
-          <img src="./homepage_files/weighted_RF.PNG" class="pub-thumb" alt="Weighted RF">
+        <article class="pub-entry" data-topics="vision" data-type="conference">
+          <button type="button" class="pub-thumb-btn" data-caption="Image Super-Resolution via Weighted Random Forest — IEEE ICIT 2017">
+            <img src="./homepage_files/weighted_RF.PNG" class="pub-thumb contain" alt="Weighted random forest super-resolution" loading="lazy">
+            <span class="pub-thumb-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3M11 8v6M8 11h6"/></svg></span>
+          </button>
           <div class="pub-info">
-            <div class="pub-title"><a href="https://ieeexplore.ieee.org/document/7915501" target="_blank" rel="noopener">Image Super-Resolution via Weighted Random Forest</a></div>
+            <div class="pub-meta-top">
+              <span class="badge navy">Conference · IEEE ICIT 2017</span>
+            </div>
+            <h3 class="pub-title"><a href="https://ieeexplore.ieee.org/document/7915501" target="_blank" rel="noopener noreferrer">Image Super-Resolution via Weighted Random Forest</a></h3>
             <div class="pub-authors"><strong>Zhi-Song Liu</strong>, Wan-Chi Siu and Jun-Jie Huang.</div>
-            <div class="pub-venue">IEEE ICIT, 2017</div>
+            <div class="pub-venue">IEEE International Conference on Industrial Technology (ICIT), 2017</div>
             <div class="pub-links">
-              <a class="pub-link" href="https://ieeexplore.ieee.org/document/7915501" target="_blank">PDF</a>
+              <a class="pub-link" href="https://ieeexplore.ieee.org/document/7915501" target="_blank" rel="noopener noreferrer">IEEE</a>
             </div>
           </div>
-        </div>
+        </article>
       </div>
 
-      <!-- 2015 -->
+      <!-- ════════════════ 2015 ════════════════ -->
       <div class="pub-year-group">
-        <div class="pub-year">2015</div>
+        <div class="pub-year">
+          <span>2015</span>
+          <span class="pub-year-count">1 paper</span>
+        </div>
 
-        <div class="pub-entry">
-          <img src="./homepage_files/NEDI.PNG" class="pub-thumb" alt="NEDI">
+        <article class="pub-entry" data-topics="vision" data-type="conference">
+          <button type="button" class="pub-thumb-btn" data-caption="Hybrid NEDI and Wavelet-Based Super-Resolution — IEEE APSIPA-ASC 2015">
+            <img src="./homepage_files/NEDI.PNG" class="pub-thumb contain" alt="Hybrid NEDI and wavelet super-resolution" loading="lazy">
+            <span class="pub-thumb-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3M11 8v6M8 11h6"/></svg></span>
+          </button>
           <div class="pub-info">
-            <div class="pub-title"><a href="https://ieeexplore.ieee.org/document/7415447" target="_blank" rel="noopener">Image Super-Resolution via Hybrid NEDI and Wavelet-Based Scheme</a></div>
+            <div class="pub-meta-top">
+              <span class="badge navy">Conference · APSIPA-ASC 2015</span>
+            </div>
+            <h3 class="pub-title"><a href="https://ieeexplore.ieee.org/document/7415447" target="_blank" rel="noopener noreferrer">Image Super-Resolution via Hybrid NEDI and Wavelet-Based Scheme</a></h3>
             <div class="pub-authors"><strong>Zhi-Song Liu</strong>, Wan-Chi Siu and Jun-Jie Huang.</div>
             <div class="pub-venue">IEEE APSIPA-ASC, 2015</div>
             <div class="pub-links">
-              <a class="pub-link" href="https://ieeexplore.ieee.org/document/7415447" target="_blank">PDF</a>
+              <a class="pub-link" href="https://ieeexplore.ieee.org/document/7415447" target="_blank" rel="noopener noreferrer">IEEE</a>
             </div>
           </div>
-        </div>
+        </article>
+      </div>
+
+      <div id="pub-empty" class="pub-empty">
+        No publications match your current filter. Try clearing the search or choosing another topic.
       </div>
 
     </div>
   </section>
+
 </main>
 
-<footer>
-  © 2026 Zhi-Song Liu · LUT University, Lappeenranta, Finland
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div>© 2026 Zhi-Song Liu · LUT University, Lappeenranta–Lahti, Finland</div>
+    <div class="footer-links">
+      <a href="https://scholar.google.com/citations?user=3vm7iAwAAAAJ&hl" target="_blank" rel="noopener noreferrer">Scholar</a>
+      <a href="https://github.com/Holmes-Alan" target="_blank" rel="noopener noreferrer">GitHub</a>
+      <a href="https://orcid.org/0000-0003-4507-3097" target="_blank" rel="noopener noreferrer">ORCID</a>
+      <a href="https://amc-lahti.fi/" target="_blank" rel="noopener noreferrer">AMC-Lahti</a>
+    </div>
+  </div>
 </footer>
 
 </body>

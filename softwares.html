@@ -3,113 +3,328 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Software — Zhi-Song Liu, LUT University">
+  <meta name="description" content="Open-Source Software — Zhi-Song Liu, LUT University">
   <title>Software — Zhi-Song Liu</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <link rel="stylesheet" href="style.css">
-  <style>
-    .repo-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
-    @media (max-width: 600px) { .repo-grid { grid-template-columns: 1fr; } }
-    .repo-card {
-      border: 1px solid var(--border);
-      border-radius: 8px;
-      padding: 18px 20px;
-      background: var(--surface-alt);
-      transition: border-color 0.15s, box-shadow 0.15s;
-      text-decoration: none;
-      display: block;
-    }
-    .repo-card:hover { border-color: var(--accent); box-shadow: var(--shadow-md); text-decoration: none; }
-    .repo-name { font-weight: 600; color: var(--navy); font-size: 0.95rem; margin-bottom: 4px; }
-    .repo-desc { font-size: 0.85rem; color: var(--text-mid); line-height: 1.5; }
-    .repo-tag { display: inline-block; font-size: 0.73rem; color: var(--tag-color); background: var(--tag-bg); padding: 2px 7px; border-radius: 4px; margin-top: 8px; font-weight: 500; }
-  </style>
+  <script src="main.js" defer></script>
 </head>
 <body>
 
-<nav>
+<div class="top-accent" aria-hidden="true"></div>
+
+<nav class="site-nav" aria-label="Primary">
   <div class="nav-inner">
-    <a class="nav-brand" href="index.html">Zhi-Song Liu</a>
-    <a href="index.html">Home</a>
-    <a href="publications.html">Publications</a>
-    <a href="softwares.html" class="active">Software</a>
-    <a href="services.html">Services</a>
-    <a href="news.html">News</a>
+    <a class="nav-brand" href="index.html">
+      Zhi-Song Liu
+      <span class="nav-brand-sub">LUT University</span>
+    </a>
+    <button type="button" class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>
+    </button>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="publications.html">Publications</a>
+      <a href="softwares.html" class="active">Software</a>
+      <a href="services.html">Services</a>
+      <a href="news.html">News</a>
+    </div>
   </div>
 </nav>
 
 <main>
 
-  <section>
+  <header class="page-header">
+    <div class="page-header-top">
+      <div>
+        <span class="eyebrow">Open-Source Code &amp; Models</span>
+        <h1 class="page-title">Software</h1>
+      </div>
+      <div class="social-links" style="margin-top:0;">
+        <a class="social-btn" href="https://github.com/Holmes-Alan" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+          GitHub Profile
+        </a>
+      </div>
+    </div>
+    <p class="page-lead">
+      Publicly released implementations, pretrained models, and interactive demos accompanying our research in atmospheric AI, flow matching, and computer vision.
+    </p>
+  </header>
+
+  <!-- ── FEATURED RELEASES (2025–2026) ── -->
+  <section aria-labelledby="featured-software">
     <div class="card">
-      <h2 class="section-title">
-        Open-Source Software
-        <a href="https://github.com/Holmes-Alan" target="_blank" rel="noopener">GitHub →</a>
-      </h2>
+      <div class="section-header">
+        <h2 id="featured-software" class="section-title">Featured Releases (2025–2026)</h2>
+      </div>
 
       <div class="repo-grid">
-        <a class="repo-card" href="https://ammarkheder.github.io/cran_pm/" target="_blank" rel="noopener">
-          <div class="repo-name">CRAN-PM</div>
-          <div class="repo-desc">Cross-resolution dual-branch Vision Transformer for 1 km PM₂.₅ forecasting across Europe. 29M pixels in 1.8 s; zero-shot transfer to USA, Canada and India (arXiv 2026).</div>
-          <span class="repo-tag">Atmospheric AI · Air Quality · ViT</span>
-        </a>
-        <a class="repo-card" href="https://ammarkheder.github.io/TopoFlow/" target="_blank" rel="noopener">
-          <div class="repo-name">TopoFlow</div>
-          <div class="repo-desc">Physics-guided ViT for multi-pollutant forecasting over China (PM₂.₅, PM₁₀, SO₂, NO₂, CO, O₃). Wind-guided patch reordering + topography-aware attention; 71–80% improvement over operational systems (arXiv:2602.16821, under review).</div>
-          <span class="repo-tag">Atmospheric AI · Multi-Pollutant · ViT</span>
-        </a>
-        <a class="repo-card" href="https://github.com/Holmes-Alan/PUFM" target="_blank" rel="noopener">
-          <div class="repo-name">PUFM</div>
-          <div class="repo-desc">Efficient point cloud upsampling via flow matching (AAAI 2026). Colab demo available.</div>
-          <span class="repo-tag">Flow Matching · 3D Vision</span>
-        </a>
-        <a class="repo-card" href="https://arxiv.org/abs/2502.11941" target="_blank" rel="noopener">
-          <div class="repo-name">AQ-Net</div>
-          <div class="repo-desc">Spatio-temporal air quality reanalysis model with LSTM, multi-head attention and neural kNN for PM₂.₅ prediction (SCIA 2025).</div>
-          <span class="repo-tag">Atmospheric AI · Air Quality</span>
-        </a>
-        <a class="repo-card" href="https://github.com/Holmes-Alan/ABPN" target="_blank" rel="noopener">
-          <div class="repo-name">ABPN</div>
-          <div class="repo-desc">Adaptive blend pyramid network for ultra high-resolution photo retouching (CVPR 2021)</div>
-          <span class="repo-tag">Image Processing</span>
-        </a>
-        <a class="repo-card" href="https://github.com/Holmes-Alan/dSRVAE" target="_blank" rel="noopener">
-          <div class="repo-name">dSRVAE</div>
-          <div class="repo-desc">Deep blind image super-resolution via coupled noise estimation</div>
-          <span class="repo-tag">Super-Resolution</span>
-        </a>
-        <a class="repo-card" href="https://github.com/Holmes-Alan/ST-VAE" target="_blank" rel="noopener">
-          <div class="repo-name">ST-VAE</div>
-          <div class="repo-desc">Arbitrary style transfer via multi-adaptation network (ACM-MM 2020)</div>
-          <span class="repo-tag">Style Transfer</span>
-        </a>
-        <a class="repo-card" href="https://github.com/Holmes-Alan/funnynet" target="_blank" rel="noopener">
-          <div class="repo-name">FunnyNet</div>
-          <div class="repo-desc">Audiovisual learning of funny moments in videos (ACCV 2022, Best Student Award HM)</div>
-          <span class="repo-tag">Video Understanding</span>
-        </a>
-        <a class="repo-card" href="https://github.com/WangLiwen1994/DLN" target="_blank" rel="noopener">
-          <div class="repo-name">DLN</div>
-          <div class="repo-desc">Deep relighting networks for image light source manipulation (ECCV 2020)</div>
-          <span class="repo-tag">Image Relighting</span>
-        </a>
-        <a class="repo-card" href="https://github.com/rlct1/DeepGIN" target="_blank" rel="noopener">
-          <div class="repo-name">DeepGIN</div>
-          <div class="repo-desc">Deep generative inpainting network for extreme image inpainting (ECCV 2020)</div>
-          <span class="repo-tag">Image Inpainting</span>
-        </a>
-        <a class="repo-card" href="https://github.com/Holmes-Alan/HBPN" target="_blank" rel="noopener">
-          <div class="repo-name">HBPN</div>
-          <div class="repo-desc">Hierarchical back projection network — top-ranked on Urban100, BSD100, Manga109</div>
-          <span class="repo-tag">Super-Resolution</span>
-        </a>
+
+        <article class="repo-card featured">
+          <div class="repo-top">
+            <h3 class="repo-name">TopoFlow</h3>
+            <span class="repo-venue">npj CAS 2026</span>
+          </div>
+          <p class="repo-desc">
+            Physics-guided Vision Transformer for multi-pollutant air quality forecasting over China (PM₂.₅, PM₁₀, SO₂, NO₂, CO, O₃) using wind-guided patch reordering and topography-aware attention; 71–80% improvement over operational systems.
+          </p>
+          <div class="repo-tags">
+            <span class="repo-tag teal">Atmospheric AI</span>
+            <span class="repo-tag teal">Multi-Pollutant</span>
+            <span class="repo-tag">ViT</span>
+          </div>
+          <div class="repo-actions">
+            <a class="pub-link" href="https://github.com/AmmarKheder/TopoFlow" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a class="pub-link" href="https://ammarkheder.github.io/TopoFlow/" target="_blank" rel="noopener noreferrer">Project</a>
+            <a class="pub-link" href="https://www.nature.com/articles/s41612-026-01417-5" target="_blank" rel="noopener noreferrer">Nature / DOI</a>
+          </div>
+        </article>
+
+        <article class="repo-card featured">
+          <div class="repo-top">
+            <h3 class="repo-name">CRAN-PM</h3>
+            <span class="repo-venue">arXiv 2026</span>
+          </div>
+          <p class="repo-desc">
+            Cross-resolution dual-branch Vision Transformer for 1 km PM₂.₅ forecasting across Europe. Processes 29M pixels in 1.8 s with strong zero-shot transfer to the USA, Canada, and India.
+          </p>
+          <div class="repo-tags">
+            <span class="repo-tag teal">Atmospheric AI</span>
+            <span class="repo-tag teal">Air Quality</span>
+            <span class="repo-tag">Cross-Resolution ViT</span>
+          </div>
+          <div class="repo-actions">
+            <a class="pub-link" href="https://github.com/AmmarKheder/cran_pm" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a class="pub-link" href="https://ammarkheder.github.io/cran_pm/" target="_blank" rel="noopener noreferrer">Project</a>
+            <a class="pub-link" href="https://arxiv.org/abs/2603.11725" target="_blank" rel="noopener noreferrer">arXiv</a>
+          </div>
+        </article>
+
+        <article class="repo-card featured cobalt">
+          <div class="repo-top">
+            <h3 class="repo-name">PUFM</h3>
+            <span class="repo-venue">AAAI 2026</span>
+          </div>
+          <p class="repo-desc">
+            Efficient 3D point cloud upsampling via flow matching with midpoint interpolation and pre-alignment, enabling fast, high-fidelity surface reconstruction.
+          </p>
+          <div class="repo-tags">
+            <span class="repo-tag">Flow Matching</span>
+            <span class="repo-tag">3D Vision</span>
+            <span class="repo-tag">Point Clouds</span>
+          </div>
+          <div class="repo-actions">
+            <a class="pub-link" href="https://github.com/Holmes-Alan/PUFM" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a class="pub-link" href="https://colab.research.google.com/github/Holmes-Alan/PUFM/blob/main/PUFM_test.ipynb" target="_blank" rel="noopener noreferrer">Colab Demo</a>
+            <a class="pub-link" href="https://doi.org/10.1609/aaai.v40i9.37685" target="_blank" rel="noopener noreferrer">DOI</a>
+          </div>
+        </article>
+
+        <article class="repo-card featured cobalt">
+          <div class="repo-top">
+            <h3 class="repo-name">PUFM++ (Enhanced_PUFM)</h3>
+            <span class="repo-venue">arXiv 2025</span>
+          </div>
+          <p class="repo-desc">
+            Enhanced flow-matching framework extending PUFM to robustly reconstruct dense, accurate 3D point clouds from sparse, noisy, and partial observations.
+          </p>
+          <div class="repo-tags">
+            <span class="repo-tag">Flow Matching</span>
+            <span class="repo-tag">3D Reconstruction</span>
+          </div>
+          <div class="repo-actions">
+            <a class="pub-link" href="https://github.com/Holmes-Alan/Enhanced_PUFM" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a class="pub-link" href="https://arxiv.org/abs/2512.20988" target="_blank" rel="noopener noreferrer">arXiv</a>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── SELECTED REPOSITORIES ── -->
+  <section aria-labelledby="all-repos">
+    <div class="card">
+      <div class="section-header">
+        <h2 id="all-repos" class="section-title">Selected Repositories (2019–2025)</h2>
+      </div>
+
+      <div class="repo-grid">
+
+        <article class="repo-card">
+          <div class="repo-top">
+            <h3 class="repo-name">AQ-Net</h3>
+            <span class="repo-venue">SCIA 2025</span>
+          </div>
+          <p class="repo-desc">Spatio-temporal air quality reanalysis model combining LSTM, multi-head attention, and neural kNN for PM₂.₅ prediction.</p>
+          <div class="repo-tags">
+            <span class="repo-tag teal">Atmospheric AI</span>
+            <span class="repo-tag teal">Air Quality</span>
+          </div>
+          <div class="repo-actions">
+            <a class="pub-link" href="https://arxiv.org/abs/2502.11941" target="_blank" rel="noopener noreferrer">arXiv</a>
+            <a class="pub-link" href="https://doi.org/10.1007/978-3-031-95911-0_6" target="_blank" rel="noopener noreferrer">DOI</a>
+          </div>
+        </article>
+
+        <article class="repo-card">
+          <div class="repo-top">
+            <h3 class="repo-name">TxST</h3>
+            <span class="repo-venue">ECCV 2024 W</span>
+          </div>
+          <p class="repo-desc">Artist-aware image style transfer via text-guided contrastive learning bridging visual and textual style representations.</p>
+          <div class="repo-tags">
+            <span class="repo-tag">Style Transfer</span>
+            <span class="repo-tag">Contrastive Learning</span>
+          </div>
+          <div class="repo-actions">
+            <a class="pub-link" href="https://github.com/Holmes-Alan/TxST" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a class="pub-link" href="https://colab.research.google.com/drive/1RO_gZBqSHoNWt-lo8oaw5NBI2E3dXASi?usp=sharing" target="_blank" rel="noopener noreferrer">Colab Demo</a>
+            <a class="pub-link" href="https://doi.org/10.1007/978-3-031-92808-6_1" target="_blank" rel="noopener noreferrer">DOI</a>
+          </div>
+        </article>
+
+        <article class="repo-card">
+          <div class="repo-top">
+            <h3 class="repo-name">FunnyNet</h3>
+            <span class="repo-venue">ACCV 2022 · IJCV 2024</span>
+          </div>
+          <p class="repo-desc">Audiovisual and multimodal learning of funny moments in videos (ACCV 2022 Best Student Award Honorable Mention).</p>
+          <div class="repo-tags">
+            <span class="repo-tag">Video Understanding</span>
+            <span class="repo-tag">Multimodal</span>
+          </div>
+          <div class="repo-actions">
+            <a class="pub-link" href="https://github.com/Holmes-Alan/funnynet" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a class="pub-link" href="https://www.lix.polytechnique.fr/vista/projects/2022_accv_liu/" target="_blank" rel="noopener noreferrer">Project</a>
+            <a class="pub-link" href="https://arxiv.org/pdf/2401.04210.pdf" target="_blank" rel="noopener noreferrer">IJCV PDF</a>
+          </div>
+        </article>
+
+        <article class="repo-card">
+          <div class="repo-top">
+            <h3 class="repo-name">ABPN</h3>
+            <span class="repo-venue">CVPR 2021</span>
+          </div>
+          <p class="repo-desc">Adaptive blend pyramid network for real-time local retouching of ultra high-resolution photographs.</p>
+          <div class="repo-tags">
+            <span class="repo-tag">Image Processing</span>
+            <span class="repo-tag">Photo Retouching</span>
+          </div>
+          <div class="repo-actions">
+            <a class="pub-link" href="https://github.com/Holmes-Alan/ABPN" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a class="pub-link" href="https://arxiv.org/abs/2105.02825" target="_blank" rel="noopener noreferrer">arXiv</a>
+          </div>
+        </article>
+
+        <article class="repo-card">
+          <div class="repo-top">
+            <h3 class="repo-name">dSRVAE</h3>
+            <span class="repo-venue">IEEE SPL 2021</span>
+          </div>
+          <p class="repo-desc">Deep blind image super-resolution via coupled noise estimation and variational autoencoder modeling.</p>
+          <div class="repo-tags">
+            <span class="repo-tag">Super-Resolution</span>
+            <span class="repo-tag">VAE</span>
+          </div>
+          <div class="repo-actions">
+            <a class="pub-link" href="https://github.com/Holmes-Alan/dSRVAE" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a class="pub-link" href="https://arxiv.org/abs/2009.14530" target="_blank" rel="noopener noreferrer">arXiv</a>
+          </div>
+        </article>
+
+        <article class="repo-card">
+          <div class="repo-top">
+            <h3 class="repo-name">RefSR</h3>
+            <span class="repo-venue">Face SR · Dataset</span>
+          </div>
+          <p class="repo-desc">Reference-based face super-resolution via conditional variational autoencoders (RefVAE) along with the RefSR-Face benchmark dataset.</p>
+          <div class="repo-tags">
+            <span class="repo-tag">Super-Resolution</span>
+            <span class="repo-tag">CVAE</span>
+          </div>
+          <div class="repo-actions">
+            <a class="pub-link" href="https://github.com/Holmes-Alan/RefSR" target="_blank" rel="noopener noreferrer">GitHub</a>
+          </div>
+        </article>
+
+        <article class="repo-card">
+          <div class="repo-top">
+            <h3 class="repo-name">ST-VAE</h3>
+            <span class="repo-venue">ACM MM 2020</span>
+          </div>
+          <p class="repo-desc">Arbitrary image style transfer via multi-adaptation network and variational latent style modeling.</p>
+          <div class="repo-tags">
+            <span class="repo-tag">Style Transfer</span>
+          </div>
+          <div class="repo-actions">
+            <a class="pub-link" href="https://github.com/Holmes-Alan/ST-VAE" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a class="pub-link" href="https://arxiv.org/abs/2008.04227" target="_blank" rel="noopener noreferrer">arXiv</a>
+          </div>
+        </article>
+
+        <article class="repo-card">
+          <div class="repo-top">
+            <h3 class="repo-name">DLN</h3>
+            <span class="repo-venue">ECCV 2020 W</span>
+          </div>
+          <p class="repo-desc">Deep relighting networks for controllable single-image light source manipulation.</p>
+          <div class="repo-tags">
+            <span class="repo-tag">Image Relighting</span>
+          </div>
+          <div class="repo-actions">
+            <a class="pub-link" href="https://github.com/WangLiwen1994/DLN" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a class="pub-link" href="https://arxiv.org/abs/2008.00682" target="_blank" rel="noopener noreferrer">arXiv</a>
+          </div>
+        </article>
+
+        <article class="repo-card">
+          <div class="repo-top">
+            <h3 class="repo-name">DeepGIN</h3>
+            <span class="repo-venue">ECCV 2020 W</span>
+          </div>
+          <p class="repo-desc">Deep generative inpainting network designed for extreme missing-region image reconstruction.</p>
+          <div class="repo-tags">
+            <span class="repo-tag">Image Inpainting</span>
+          </div>
+          <div class="repo-actions">
+            <a class="pub-link" href="https://github.com/rlct1/DeepGIN" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a class="pub-link" href="https://arxiv.org/abs/2008.10480" target="_blank" rel="noopener noreferrer">arXiv</a>
+          </div>
+        </article>
+
+        <article class="repo-card">
+          <div class="repo-top">
+            <h3 class="repo-name">HBPN</h3>
+            <span class="repo-venue">CVPR 2019 W</span>
+          </div>
+          <p class="repo-desc">Hierarchical back projection network for image super-resolution — top-ranked on Urban100, BSD100, and Manga109.</p>
+          <div class="repo-tags">
+            <span class="repo-tag">Super-Resolution</span>
+          </div>
+          <div class="repo-actions">
+            <a class="pub-link" href="https://github.com/Holmes-Alan/HBPN" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a class="pub-link" href="https://arxiv.org/abs/1906.06874" target="_blank" rel="noopener noreferrer">arXiv</a>
+          </div>
+        </article>
+
       </div>
     </div>
   </section>
 
 </main>
 
-<footer>
-  © 2026 Zhi-Song Liu · LUT University, Lappeenranta, Finland
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div>© 2026 Zhi-Song Liu · LUT University, Lappeenranta–Lahti, Finland</div>
+    <div class="footer-links">
+      <a href="https://scholar.google.com/citations?user=3vm7iAwAAAAJ&hl" target="_blank" rel="noopener noreferrer">Scholar</a>
+      <a href="https://github.com/Holmes-Alan" target="_blank" rel="noopener noreferrer">GitHub</a>
+      <a href="https://orcid.org/0000-0003-4507-3097" target="_blank" rel="noopener noreferrer">ORCID</a>
+      <a href="https://amc-lahti.fi/" target="_blank" rel="noopener noreferrer">AMC-Lahti</a>
+    </div>
+  </div>
 </footer>
 
 </body>

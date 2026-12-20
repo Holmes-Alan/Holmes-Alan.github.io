@@ -3,113 +3,231 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="News &amp; Open Positions — Zhi-Song Liu, LUT University">
+  <meta name="description" content="News &amp; Prospective Students — Zhi-Song Liu, LUT University">
   <title>News — Zhi-Song Liu</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <link rel="stylesheet" href="style.css">
+  <script src="main.js" defer></script>
 </head>
 <body>
 
-<nav>
+<div class="top-accent" aria-hidden="true"></div>
+
+<nav class="site-nav" aria-label="Primary">
   <div class="nav-inner">
-    <a class="nav-brand" href="index.html">Zhi-Song Liu</a>
-    <a href="index.html">Home</a>
-    <a href="publications.html">Publications</a>
-    <a href="softwares.html">Software</a>
-    <a href="services.html">Services</a>
-    <a href="news.html" class="active">News</a>
+    <a class="nav-brand" href="index.html">
+      Zhi-Song Liu
+      <span class="nav-brand-sub">LUT University</span>
+    </a>
+    <button type="button" class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>
+    </button>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="publications.html">Publications</a>
+      <a href="softwares.html">Software</a>
+      <a href="services.html">Services</a>
+      <a href="news.html" class="active">News</a>
+    </div>
   </div>
 </nav>
 
 <main>
 
-  <!-- Open Positions -->
-  <section>
-    <div class="positions-box">
-      <h3>🎓 Open PhD Position — AI &amp; Atmospheric Science</h3>
-      <p>We are looking for motivated PhD candidates to join the Atmospheric Modeling Center Lahti at LUT University, Finland.</p>
-      <p>We are looking for candidates who are:</p>
-      <ul>
-        <li>Passionate about computational codes for atmospheric science and AI</li>
-        <li>Interested in combining AI techniques with atmospheric modeling</li>
-        <li>Eager to work at the newly established AMC-Lahti center</li>
-      </ul>
-      <p>To apply, please send your <strong>motivation letter</strong>, <strong>CV (one page)</strong> and <strong>list of publications</strong> to
-        <a href="mailto:zhisong.liu@lut.fi">Zhi-Song Liu</a>.
-      </p>
+  <header class="page-header">
+    <div class="page-header-top">
+      <div>
+        <span class="eyebrow">Updates &amp; Opportunities</span>
+        <h1 class="page-title">News &amp; Prospective Students</h1>
+      </div>
+    </div>
+    <p class="page-lead">
+      Research milestones, paper acceptances, new preprints, summer schools, and information for prospective doctoral and master's researchers.
+    </p>
+  </header>
+
+  <!-- ── PROSPECTIVE STUDENTS ── -->
+  <section aria-labelledby="opportunities-heading">
+    <div class="prospective-box">
+      <div class="prospective-header">
+        <h3 id="opportunities-heading">Prospective PhD &amp; MSc Students</h3>
+        <span class="badge teal">LUT University · AMC-Lahti</span>
+      </div>
       <p>
-        <a href="./homepage_files/PhD_AMC_Lahti_v2.pdf">Download the full call for applications →</a>
+        We welcome inquiries year-round from motivated PhD candidates, MSc thesis students, and visiting researchers interested in joining our research at LUT University and the <a href="https://amc-lahti.fi/" target="_blank" rel="noopener noreferrer">Atmospheric Modeling Center Lahti (AMC-Lahti)</a>.
+      </p>
+      <ul class="prospective-list">
+        <li><strong>Atmospheric &amp; Climate AI</strong><br>Physics-guided transformers, climate downscaling, and air quality forecasting.</li>
+        <li><strong>Neural Operators &amp; Flow Matching</strong><br>Surrogate modeling for atmospheric chemistry, ODEs, and 3D point clouds.</li>
+        <li><strong>Computer Vision &amp; Restoration</strong><br>Multiscale super-resolution, generative modeling, and multimodal learning.</li>
+      </ul>
+      <p>
+        To get in touch, please email your <strong>CV</strong>, a brief <strong>motivation / research statement</strong>, and your <strong>list of publications or transcripts</strong> to
+        <a href="mailto:zhisong.liu@lut.fi">zhisong.liu@lut.fi</a>.
       </p>
     </div>
   </section>
 
-  <!-- News -->
-  <section>
+  <!-- ── NEWS ARCHIVE ── -->
+  <section aria-labelledby="archive-heading">
     <div class="card">
-      <h2 class="section-title">News</h2>
-      <ul class="news-list">
-        <li class="news-item">
-          <span class="news-date">2025-12</span>
-          <span class="news-badge">Paper</span>
-          <span class="news-body">1 paper accepted to <a href="https://www.sciencedirect.com/science/article/pii/S0893608025013978" target="_blank" rel="noopener">Neural Networks</a>.</span>
-        </li>
-        <li class="news-item">
-          <span class="news-date">2025-10</span>
-          <span class="news-badge">Paper</span>
-          <span class="news-body">1 paper accepted to <a href="https://www.sciencedirect.com/science/article/pii/S1352231025005771" target="_blank" rel="noopener">Atmospheric Environment</a>.</span>
-        </li>
-        <li class="news-item">
-          <span class="news-date">2025-10</span>
-          <span class="news-badge">Paper</span>
-          <span class="news-body">1 paper accepted to <a href="https://ieeexplore.ieee.org/abstract/document/11202690" target="_blank" rel="noopener">IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing</a>.</span>
-        </li>
-        <li class="news-item">
-          <span class="news-date">2025-10</span>
-          <span class="news-badge">Paper</span>
-          <span class="news-body">1 paper accepted to <a href="https://arxiv.org/abs/2501.15286" target="_blank" rel="noopener">AAAI 2026</a>.</span>
-        </li>
-        <li class="news-item">
-          <span class="news-date">2025-06</span>
-          <span class="news-badge">Paper</span>
-          <span class="news-body">1 paper accepted to <a href="https://arxiv.org/abs/2505.056256" target="_blank" rel="noopener">ECAI 2025</a>.</span>
-        </li>
-        <li class="news-item">
-          <span class="news-date">2025-06</span>
-          <span class="news-badge">Paper</span>
-          <span class="news-body">2 papers accepted to <a href="https://arxiv.org/abs/2502.11941" target="_blank" rel="noopener">SCIA 2025</a>.</span>
-        </li>
-        <li class="news-item">
-          <span class="news-date">2025-01</span>
-          <span class="news-badge">Paper</span>
-          <span class="news-body">1 paper accepted to <a href="https://arxiv.org/abs/2408.01829" target="_blank" rel="noopener">Neural Networks</a>.</span>
-        </li>
-        <li class="news-item">
-          <span class="news-date">2024-01</span>
-          <span class="news-badge">Paper</span>
-          <span class="news-body">1 paper accepted to <a href="https://arxiv.org/pdf/2401.04210.pdf" target="_blank" rel="noopener">International Journal of Computer Vision</a>.</span>
-        </li>
-        <li class="news-item">
-          <span class="news-date">2023-07</span>
-          <span class="news-badge">Paper</span>
-          <span class="news-body">3 papers accepted to <a href="https://2023.ieeeicip.org/" target="_blank" rel="noopener">IEEE International Conference on Image Processing</a>.</span>
-        </li>
-        <li class="news-item">
-          <span class="news-date">2022-11</span>
-          <span class="news-badge">Paper</span>
-          <span class="news-body">3 papers accepted to <a href="https://openaccess.thecvf.com/ACCV2022_workshops/MLCSA" target="_blank" rel="noopener">Asian Conference on Computer Vision (ACCV) Workshops</a>.</span>
-        </li>
-        <li class="news-item">
-          <span class="news-date">2022-11</span>
-          <span class="news-badge">Paper</span>
-          <span class="news-body">2 papers accepted to <a href="https://ml4ad.github.io/" target="_blank" rel="noopener">NeurIPS 2022 Machine Learning for Autonomous Driving Workshop</a>.</span>
-        </li>
-      </ul>
+      <div class="section-header">
+        <h2 id="archive-heading" class="section-title">News Archive</h2>
+      </div>
+
+      <div class="news-year-block">
+        <div class="news-year-heading"><span>2026</span></div>
+        <ul class="news-list">
+          <li class="news-item">
+            <span class="news-date">2026-10</span>
+            <span class="news-badge-wrap"><span class="badge warm">Preprint</span></span>
+            <span class="news-body">New arXiv preprint: <a href="https://arxiv.org/abs/2610.33771" target="_blank" rel="noopener noreferrer">An Actively Trained Neural Operator for Near-Explicit Atmospheric Chemistry (FNO-MoE)</a>.</span>
+          </li>
+          <li class="news-item">
+            <span class="news-date">2026-10</span>
+            <span class="news-badge-wrap"><span class="badge warm">Preprint</span></span>
+            <span class="news-body">New arXiv preprint: <a href="https://arxiv.org/abs/2610.33482" target="_blank" rel="noopener noreferrer">Climate Downscaling with Likelihood Functional Flow Matching (CD-FFM)</a>.</span>
+          </li>
+          <li class="news-item">
+            <span class="news-date">2026-08</span>
+            <span class="news-badge-wrap"><span class="badge teal">Teaching</span></span>
+            <span class="news-body">Served as Main Lecturer for the AMC-Lahti Summer School <a href="https://amc-lahti.fi/education/" target="_blank" rel="noopener noreferrer">First Steps in Biosphere-Atmosphere Modelling</a> (Lahti, Aug 10–21).</span>
+          </li>
+          <li class="news-item">
+            <span class="news-date">2026-06</span>
+            <span class="news-badge-wrap"><span class="badge">Journal</span></span>
+            <span class="news-body"><em>Downscaling Neural Network for Coastal Simulations</em> published in <a href="https://doi.org/10.1016/j.envsoft.2026.107147" target="_blank" rel="noopener noreferrer">Environmental Modelling &amp; Software</a> (Vol. 205, 107147).</span>
+          </li>
+          <li class="news-item">
+            <span class="news-date">2026-05</span>
+            <span class="news-badge-wrap"><span class="badge">Journal</span></span>
+            <span class="news-body"><em>Multiscale Corrections by Continuous Super-Resolution</em> published in <a href="https://doi.org/10.1016/j.neunet.2025.108516" target="_blank" rel="noopener noreferrer">Neural Networks</a> (Vol. 197, 108516).</span>
+          </li>
+          <li class="news-item">
+            <span class="news-date">2026-04</span>
+            <span class="news-badge-wrap"><span class="badge">Journal</span></span>
+            <span class="news-body"><em>TopoFlow: Physics-guided Neural Networks for High-Resolution Air Quality Prediction</em> accepted to <a href="https://www.nature.com/articles/s41612-026-01417-5" target="_blank" rel="noopener noreferrer">npj Climate and Atmospheric Science</a>.</span>
+          </li>
+          <li class="news-item">
+            <span class="news-date">2026-03</span>
+            <span class="news-badge-wrap"><span class="badge warm">Preprint</span></span>
+            <span class="news-body">New arXiv preprint: <a href="https://arxiv.org/abs/2603.11854" target="_blank" rel="noopener noreferrer">Inverse Neural Operator for ODE Parameter Optimization</a>.</span>
+          </li>
+          <li class="news-item">
+            <span class="news-date">2026-03</span>
+            <span class="news-badge-wrap"><span class="badge warm">Preprint</span></span>
+            <span class="news-body">New arXiv preprint: <a href="https://arxiv.org/abs/2603.11725" target="_blank" rel="noopener noreferrer">CRAN-PM: Cross-Resolution Attention Network for High-Resolution PM₂.₅ Prediction</a>.</span>
+          </li>
+          <li class="news-item">
+            <span class="news-date">2026-03</span>
+            <span class="news-badge-wrap"><span class="badge warm">Preprint</span></span>
+            <span class="news-body">New arXiv preprint: <a href="https://arxiv.org/abs/2603.10987" target="_blank" rel="noopener noreferrer">MCMC Informed Neural Emulators for Uncertainty Quantification in Dynamical Systems</a>.</span>
+          </li>
+          <li class="news-item">
+            <span class="news-date">2026-02</span>
+            <span class="news-badge-wrap"><span class="badge warm">Preprint</span></span>
+            <span class="news-body">New arXiv preprint: <a href="https://arxiv.org/abs/2602.16821" target="_blank" rel="noopener noreferrer">TopoFlow: Physics-guided Neural Networks for High-Resolution Air Quality Prediction</a>.</span>
+          </li>
+        </ul>
+      </div>
+
+      <div class="news-year-block">
+        <div class="news-year-heading"><span>2025</span></div>
+        <ul class="news-list">
+          <li class="news-item">
+            <span class="news-date">2025-12</span>
+            <span class="news-badge-wrap"><span class="badge warm">Preprint</span></span>
+            <span class="news-body">New arXiv preprint: <a href="https://arxiv.org/abs/2512.20988" target="_blank" rel="noopener noreferrer">PUFM++: Point Cloud Upsampling via Enhanced Flow Matching</a>.</span>
+          </li>
+          <li class="news-item">
+            <span class="news-date">2025-12</span>
+            <span class="news-badge-wrap"><span class="badge">Journal</span></span>
+            <span class="news-body">1 paper accepted to <a href="https://doi.org/10.1016/j.neunet.2025.108516" target="_blank" rel="noopener noreferrer">Neural Networks</a> (<em>Multiscale Corrections by Continuous Super-Resolution</em>).</span>
+          </li>
+          <li class="news-item">
+            <span class="news-date">2025-10</span>
+            <span class="news-badge-wrap"><span class="badge navy">Conference</span></span>
+            <span class="news-body"><em>PUFM: Efficient Point Cloud Upsampling via Flow Matching</em> accepted to <a href="https://doi.org/10.1609/aaai.v40i9.37685" target="_blank" rel="noopener noreferrer">AAAI 2026</a>.</span>
+          </li>
+          <li class="news-item">
+            <span class="news-date">2025-10</span>
+            <span class="news-badge-wrap"><span class="badge">Journal</span></span>
+            <span class="news-body">1 paper accepted to <a href="https://doi.org/10.1016/j.atmosenv.2025.121602" target="_blank" rel="noopener noreferrer">Atmospheric Environment</a>.</span>
+          </li>
+          <li class="news-item">
+            <span class="news-date">2025-10</span>
+            <span class="news-badge-wrap"><span class="badge">Journal</span></span>
+            <span class="news-body">1 paper accepted to <a href="https://doi.org/10.1109/JSTARS.2025.3621304" target="_blank" rel="noopener noreferrer">IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing (JSTARS)</a>.</span>
+          </li>
+          <li class="news-item">
+            <span class="news-date">2025-08</span>
+            <span class="news-badge-wrap"><span class="badge teal">Teaching</span></span>
+            <span class="news-body">Main Lecturer at AMC-Lahti Summer School <a href="https://amc-lahti.fi/education/" target="_blank" rel="noopener noreferrer">AI Application in Atmospheric Science</a> (25 participants, Lahti Campus).</span>
+          </li>
+          <li class="news-item">
+            <span class="news-date">2025-06</span>
+            <span class="news-badge-wrap"><span class="badge navy">Conference</span></span>
+            <span class="news-body"><em>SPIN-ODE</em> accepted to <a href="https://arxiv.org/abs/2505.05625" target="_blank" rel="noopener noreferrer">ECAI 2025</a>.</span>
+          </li>
+          <li class="news-item">
+            <span class="news-date">2025-06</span>
+            <span class="news-badge-wrap"><span class="badge navy">Conference</span></span>
+            <span class="news-body">2 papers accepted to <a href="https://doi.org/10.1007/978-3-031-95911-0_6" target="_blank" rel="noopener noreferrer">SCIA 2025</a>.</span>
+          </li>
+          <li class="news-item">
+            <span class="news-date">2025-01</span>
+            <span class="news-badge-wrap"><span class="badge">Journal</span></span>
+            <span class="news-body"><em>Neural Network Emulator for Atmospheric Chemical ODE</em> accepted to <a href="https://doi.org/10.1016/j.neunet.2024.107106" target="_blank" rel="noopener noreferrer">Neural Networks</a>.</span>
+          </li>
+        </ul>
+      </div>
+
+      <div class="news-year-block">
+        <div class="news-year-heading"><span>2024 &amp; Earlier</span></div>
+        <ul class="news-list">
+          <li class="news-item">
+            <span class="news-date">2024-08</span>
+            <span class="news-badge-wrap"><span class="badge teal">Teaching</span></span>
+            <span class="news-body">Launched first edition of AMC-Lahti Summer School <a href="https://amc-lahti.fi/education/" target="_blank" rel="noopener noreferrer">AI Application in Atmospheric Science</a> (21 participants).</span>
+          </li>
+          <li class="news-item">
+            <span class="news-date">2024-07</span>
+            <span class="news-badge-wrap"><span class="badge navy">Conference</span></span>
+            <span class="news-body">Papers accepted to <a href="https://link.springer.com/chapter/10.1007/978-3-031-73007-8_7" target="_blank" rel="noopener noreferrer">ECCV 2024</a>, <a href="https://doi.org/10.1007/978-3-031-92808-6_1" target="_blank" rel="noopener noreferrer">ECCV 2024 Workshops</a>, and <a href="https://doi.org/10.3233/FAIA240554" target="_blank" rel="noopener noreferrer">ECAI 2024</a>.</span>
+          </li>
+          <li class="news-item">
+            <span class="news-date">2024-01</span>
+            <span class="news-badge-wrap"><span class="badge">Journal</span></span>
+            <span class="news-body"><em>FunnyNet-W</em> accepted to <a href="https://arxiv.org/pdf/2401.04210.pdf" target="_blank" rel="noopener noreferrer">International Journal of Computer Vision (IJCV)</a>.</span>
+          </li>
+          <li class="news-item">
+            <span class="news-date">2023-07</span>
+            <span class="news-badge-wrap"><span class="badge navy">Conference</span></span>
+            <span class="news-body">3 papers accepted to <a href="https://2023.ieeeicip.org/" target="_blank" rel="noopener noreferrer">IEEE International Conference on Image Processing (ICIP 2023)</a>.</span>
+          </li>
+          <li class="news-item">
+            <span class="news-date">2022-11</span>
+            <span class="news-badge-wrap"><span class="badge navy">Conference</span></span>
+            <span class="news-body">Papers accepted to <a href="https://openaccess.thecvf.com/ACCV2022_workshops/MLCSA" target="_blank" rel="noopener noreferrer">ACCV 2022</a> (<em>FunnyNet</em> awarded Best Student Award Honorable Mention) and <a href="https://ml4ad.github.io/" target="_blank" rel="noopener noreferrer">NeurIPS 2022 ML4AD Workshop</a>.</span>
+          </li>
+        </ul>
+      </div>
+
     </div>
   </section>
 
 </main>
 
-<footer>
-  © 2026 Zhi-Song Liu · LUT University, Lappeenranta, Finland
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div>© 2026 Zhi-Song Liu · LUT University, Lappeenranta–Lahti, Finland</div>
+    <div class="footer-links">
+      <a href="https://scholar.google.com/citations?user=3vm7iAwAAAAJ&hl" target="_blank" rel="noopener noreferrer">Scholar</a>
+      <a href="https://github.com/Holmes-Alan" target="_blank" rel="noopener noreferrer">GitHub</a>
+      <a href="https://orcid.org/0000-0003-4507-3097" target="_blank" rel="noopener noreferrer">ORCID</a>
+      <a href="https://amc-lahti.fi/" target="_blank" rel="noopener noreferrer">AMC-Lahti</a>
+    </div>
+  </div>
 </footer>
 
 </body>
